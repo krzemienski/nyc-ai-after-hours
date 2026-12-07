@@ -1,0 +1,6 @@
+research-output/
+__pycache__/
+.env
+dist/source.zip
+dist/source.bundle
+dist/code/

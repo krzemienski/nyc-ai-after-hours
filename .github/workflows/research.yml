@@ -1,0 +1,37 @@
+name: Research NYC events
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 13 * * 1'
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check research configuration
+        id: config
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Set ANTHROPIC_API_KEY to enable research."
+          fi
+      - if: steps.config.outputs.enabled == 'true'
+        run: docker build -t nyc-research ./research
+      - if: steps.config.outputs.enabled == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          mkdir -p research-output
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -e ANTHROPIC_API_KEY -v "$PWD/dist/events.json:/data/events.json:ro" -v "$PWD/research-output:/out" nyc-research
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.config.outputs.enabled == 'true'
+        with:
+          name: event-research-${{ github.run_id }}-${{ github.run_attempt }}
+          path: research-output/*.json
+          if-no-files-found: warn
