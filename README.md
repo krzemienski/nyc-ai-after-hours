@@ -23,8 +23,9 @@ magick -background black dist/social-preview.svg dist/social-preview.png
 ```
 
 The public site is https://nyc.withagents.dev/. `dist/index.html` uses that
-origin for its canonical link, `og:url`, and both `social-preview.png` image
-URLs. If the site moves, change all four values together. Social crawlers must
+origin for its canonical link, `og:url`, and the three `social-preview.png`
+image URLs (`og:image`, `og:image:secure_url`, `twitter:image`). If the site
+moves, change all five values together. Social crawlers must
 retrieve the page and image without signing in. After a change, check a shared
 link in the target platform's preview inspector, because platforms cache cards.
 

@@ -5,8 +5,16 @@
     : location.pathname.endsWith('/system.html') ? 'design_system' : 'calendar';
 
   function trackEvent(name, data = {}) {
+    const payload = { page, ...data };
     try {
-      const result = window.umami?.track(name, { page, ...data });
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, payload);
+      }
+    } catch {
+      // Measurement must never interrupt browsing or navigation.
+    }
+    try {
+      const result = window.umami?.track(name, payload);
       result?.catch?.(() => {});
     } catch {
       // Measurement must never interrupt browsing or navigation.
