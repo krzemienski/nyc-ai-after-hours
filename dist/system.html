@@ -1,1 +1,61 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000"><link rel="stylesheet" href="nk-system.css"><title>Nick Krzemienski Design System · After Hours</title></head><body><a class="skip" href="#main">Skip to content</a><div class="top"><div class="shell"><a class="brand" href="./"><b>NK</b>&nbsp;/ NYC AI AFTER HOURS</a><nav aria-label="Main navigation"><a href="./#events">Events</a><a href="./#communities">Communities</a><a href="summit-2026.html">Summit week</a><a href="system.html">Design system</a></nav></div></div><main class="shell notes" id="main"><header class="hero" style="display:block"><div class="kicker">DESIGN SYSTEM / AFTER HOURS</div><h1>Nick Krzemienski<br><span>Design System.</span></h1><p>A reusable black-first interface for research directories, engineering tools and field notes.</p></header><section class="section"><h2>Where it comes from</h2><p><strong>Awesome Video</strong> uses a keyboard-searchable index, categories, tagged records and featured picks. Its Terminal system specifies pure black, square corners, monospace type, thin boundaries and a two-pixel focus ring. The community calendar carries those properties into search, event cards and filters. <a href="https://awesome.video/">Live directory</a> · <a href="https://github.com/krzemienski/awesome-list-site/blob/main/docs/DESIGN-SYSTEM.md">Source design system</a></p><p><strong>WithAgents</strong> gives each field note an identifiable subject, date and context. Its design write-up assigns cyan to data and documents a separate black-and-magenta project palette. Here, cyan marks actionable information, pink draws attention to the launch collection, and every event carries its own check date and host link. <a href="https://withagents.dev/">Field journal</a> · <a href="https://withagents.dev/posts/post-10-stitch-design-to-code">Design notes</a></p></section><section class="section"><h2>Color and roles</h2><div class="sources"><article><h3><span class="swatch" style="background:#000000"></span>Canvas</h3><div class="meta">#000000</div><p>Pure black on every page.</p></article><article><h3><span class="swatch" style="background:#0b0c0d"></span>Panels</h3><div class="meta">#0b0c0d</div><p>Subtle elevation for event records.</p></article><article><h3><span class="swatch" style="background:#e8e8e0"></span>Ink</h3><div class="meta">#e8e8e0</div><p>Primary text and headlines.</p></article><article><h3><span class="swatch" style="background:#22d3ee"></span>Data</h3><div class="meta">#22d3ee</div><p>Links, event metadata and keyboard focus.</p></article><article><h3><span class="swatch" style="background:#fa8ed4"></span>Feature</h3><div class="meta">#fa8ed4</div><p>Editorial emphasis and collection highlights.</p></article><article><h3><span class="swatch" style="background:#b1e892"></span>Positive</h3><div class="meta">#b1e892</div><p>Attendance details.</p></article><article><h3><span class="swatch" style="background:#ffd184"></span>Attention</h3><div class="meta">#ffd184</div><p>Waitlists and sold-out listings.</p></article></div></section><section class="section"><h2>Type, structure and interaction</h2><p>Use a sans-serif family for headlines and descriptions. Use the system’s monospace stack for dates, venues’ access terms, counts and check dates. Body leading is 1.55. Surfaces use a one-pixel rule and square corners.</p><p>Start with the task: search, choose a community, check entry, then open the organizer or map. Support keyboard search with ⌘K or Ctrl+K, a skip link, visible focus and reduced motion. Spell out every admission status alongside its color.</p><a href="nk-system.css" download>Download the complete CSS tokens and components</a></section></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="nk-system.css">
+<title>Nick Krzemienski Design System · After Hours</title>
+<script defer src="analytics.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><div class="shell">
+<a class="brand" href="./"><b>NK</b>&nbsp;/ NYC AI AFTER HOURS</a>
+<nav aria-label="Main navigation"><a href="./#events">Events</a><a href="./#communities">Communities</a><a href="summit-2026.html">Summit week</a><a href="system.html">Design system</a></nav>
+</div></div>
+<main class="shell notes" id="main">
+<header class="hero" style="display:block">
+<div class="kicker">DESIGN SYSTEM / AFTER HOURS</div>
+<h1>Nick Krzemienski<br><span>Design System.</span></h1>
+<p>A reusable true-black interface for research directories, engineering tools and field notes.</p>
+</header>
+<section class="section">
+<h2>Where it comes from</h2>
+<p><strong>Awesome Video</strong> uses a keyboard-searchable index, categories, tagged records and featured picks. Its Terminal system specifies pure black, square corners, monospace type, thin boundaries and a two-pixel focus ring. The community calendar carries those properties into search, event cards and filters. <a href="https://awesome.video/">Live directory</a> · <a href="https://github.com/krzemienski/awesome-list-site/blob/main/docs/DESIGN-SYSTEM.md">Source design system</a></p>
+<p><strong>WithAgents</strong> gives each field note an identifiable subject, date and context. Its design write-up assigns cyan to data and documents a separate black-and-magenta project palette. Here, cyan marks actionable information, pink draws attention to the launch collection, and every event carries its own check date and host link. <a href="https://withagents.dev/">Field journal</a> · <a href="https://withagents.dev/posts/post-10-stitch-design-to-code">Design notes</a></p>
+</section>
+<section class="section">
+<h2>Color and roles</h2>
+<p>True black, no gradients. The calendar, Summit guide and this documentation share the same surface tokens. Hierarchy comes from borders, spacing and typography, not lighter fills. Hover changes borders or text; it never raises the background color.</p>
+<div class="sources">
+<article><h3><span class="swatch" style="background:var(--nk-canvas)"></span>Canvas</h3><div class="meta">--nk-canvas · #000000</div><p>Pure black on every page.</p></article>
+<article><h3><span class="swatch" style="background:var(--nk-panel)"></span>Panels</h3><div class="meta">--nk-panel · #000000</div><p>Event records, community cards, highlighted sections and form controls. Borders define their edges.</p></article>
+<article><h3><span class="swatch" style="background:var(--nk-raised)"></span>Raised</h3><div class="meta">--nk-raised · #000000</div><p>A semantic alias for interactive surfaces, not a lighter shade. Hover keeps the same true-black fill.</p></article>
+<article><h3><span class="swatch" style="background:var(--nk-ink)"></span>Ink</h3><div class="meta">#e8e8e0</div><p>Primary text and headlines.</p></article>
+<article><h3><span class="swatch" style="background:var(--nk-line)"></span>Boundary</h3><div class="meta">#34363a</div><p>One-pixel rules separate surfaces. This is a border color, not a panel fill.</p></article>
+<article><h3><span class="swatch" style="background:var(--nk-data)"></span>Data</h3><div class="meta">#22d3ee</div><p>Links, event metadata and the two-pixel keyboard focus outline.</p></article>
+<article><h3><span class="swatch" style="background:var(--nk-feature)"></span>Feature</h3><div class="meta">#fa8ed4</div><p>Editorial emphasis and collection highlight borders, never gradient fills.</p></article>
+<article><h3><span class="swatch" style="background:var(--nk-positive)"></span>Positive</h3><div class="meta">#b1e892</div><p>Attendance details, always accompanied by written terms.</p></article>
+<article><h3><span class="swatch" style="background:var(--nk-warning)"></span>Attention</h3><div class="meta">#ffd184</div><p>Waitlists and sold-out listings, always labeled in words.</p></article>
+</div>
+<p>Palette swatches above illustrate text and border colors; they are not alternative surface fills. The embedded third-party venue map keeps its provider’s own appearance. Its surrounding site interface remains true black.</p>
+</section>
+<section class="section">
+<h2>Type, structure and interaction</h2>
+<p>Use a sans-serif family for headlines and descriptions. Use the system’s monospace stack for dates, venues’ access terms, counts and check dates. Body leading is 1.55. Surfaces use a one-pixel rule and square corners.</p>
+<p>Start with the task: search, choose a community, check entry, then open the organizer or map. Support keyboard search with ⌘K or Ctrl+K, a skip link, visible focus and reduced motion. Spell out every admission status alongside its color.</p>
+<article class="record">
+<div class="meta">COMPONENT EXAMPLE · NOT AN EVENT</div>
+<h4>One surface, clear boundaries</h4>
+<p>Cards and controls stay black. A cyan focus outline identifies the active control, and written status text conveys the meaning without relying on color.</p>
+<label for="surface-example">Example control</label>
+<select id="surface-example"><option>True-black surface</option><option>Same surface on selection</option></select>
+<p class="status warn">Example status · waitlist</p>
+<div class="links"><a href="./#events">Try the calendar controls</a><a href="summit-2026.html#map">View the Summit map</a></div>
+</article>
+<p><a href="nk-system.css" download>Download the complete CSS tokens and components</a></p>
+</section>
+</main>
+</body>
+</html>

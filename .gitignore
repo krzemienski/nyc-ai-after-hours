@@ -1,6 +1,7 @@
 research-output/
 __pycache__/
 .env
-dist/source.zip
-dist/source.bundle
-dist/code/
+# Built by scripts/release.sh on startup, after merges, and before publishing.
+/dist/source.zip
+/dist/source.bundle
+/dist/code/

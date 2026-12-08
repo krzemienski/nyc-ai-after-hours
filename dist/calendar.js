@@ -2,6 +2,15 @@
 const query = document.querySelector('#query');
 const category = document.querySelector('#category');
 const period = document.querySelector('#period');
+const admission = document.querySelector('#admission');
+const price = document.querySelector('#price');
+const age = document.querySelector('#age');
+const attendanceLabels = {
+  registration: {open:'Open registration',approval:'Approval required',waitlist:'Waitlist only','invite-only':'Invitation only',unconfirmed:'Admission unconfirmed','sold-out':'Sold out'},
+  price: {free:'Free entry',paid:'Paid entry',mixed:'Free for members / paid otherwise',unconfirmed:'Price unconfirmed'},
+  age: {'all-ages':'All ages','21-plus':'21+',unconfirmed:'Age requirement unconfirmed'}
+};
+const actions = {open:'Registration',approval:'Request a spot',waitlist:'Waitlist','invite-only':'Invitation details',unconfirmed:'Check admission','sold-out':'Host listing'};
 const results = document.querySelector('#results');
 const count = document.querySelector('#count');
 const params = new URLSearchParams(location.search);
@@ -25,10 +34,11 @@ function link(text, href) {
 }
 function card(event) {
   const node = element('article', '', 'record');
-  const closed = /sold out|waitlist/i.test(event.status);
+  const closed = ['sold-out','waitlist'].includes(event.attendance.registration);
   node.append(element('div', event.time+' · '+event.category,'meta'),element('h4',event.title),element('div',event.venue,'venue'),element('p',event.description),element('div',event.status,'status'+(closed?' warn':'')));
   const links=element('div','','links');
-  const action=/sold out/i.test(event.status)?'Host listing':/waitlist/i.test(event.status)?'Waitlist':/approval|apply/i.test(event.status)?'Request a spot':'Registration';
+  node.append(element('div',Object.entries(attendanceLabels).map(([field,labels])=>labels[event.attendance[field]]).join(' · '),'meta'));
+  const action=actions[event.attendance.registration];
   links.append(link(action,event.url));
   if(event.address) links.append(link('Map','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(event.address)));
   if(event.source && event.source!==event.url) links.append(link('Source',event.source));
@@ -42,6 +52,10 @@ function render() {
     const past = (event.end || event.date) < today;
     if((period.value==='past' && !past)||(period.value==='upcoming' && past)) continue;
     if(category.value && category.value!==event.category) continue;
+    if(admission.value && event.attendance.registration!==admission.value) continue;
+    if(price.value && event.attendance.price!==price.value) continue;
+    if(age.value==='exclude-21' && event.attendance.age==='21-plus') continue;
+    if(age.value && age.value!=='exclude-21' && event.attendance.age!==age.value) continue;
     if(needle && ![event.title,event.description,event.venue,event.category,event.status,event.address].join(' ').toLowerCase().includes(needle)) continue;
     if(!groups.has(event.date)) groups.set(event.date,[]);
     groups.get(event.date).push(event);
@@ -57,7 +71,7 @@ function render() {
 }
 function update() {
   const url=new URL(location.href);
-  for(const [k,value] of [['q',query.value],['category',category.value],['when',period.value==='upcoming'?'':period.value]]) {
+  for(const [k,value] of [['q',query.value],['category',category.value],['when',period.value==='upcoming'?'':period.value],['admission',admission.value],['price',price.value],['age',age.value]]) {
     if(value) url.searchParams.set(k,value);else url.searchParams.delete(k);
   }
   history.replaceState(null,'',url);render();
@@ -66,11 +80,20 @@ async function start(){
   const response=await fetch('events.json');
   if(!response.ok) throw Error('Catalog unavailable');
   events=(await response.json()).sort((a,b)=>a.date.localeCompare(b.date));
+  // Every value is editorial data, never inferred from prose or missing fields.
+  for(const event of events) {
+    for(const [field,labels] of Object.entries(attendanceLabels)) {
+      if(!Object.hasOwn(labels,event.attendance?.[field])) throw Error('Unreviewed attendance data');
+    }
+  }
   for(const name of [...new Set(events.map(e=>e.category))].sort()) category.add(new Option(name,name));
   query.value=params.get('q')||'';
   if([...category.options].some(o=>o.value===params.get('category'))) category.value=params.get('category');
   if(['all','past'].includes(params.get('when')))period.value=params.get('when');
-  render();query.oninput=category.onchange=period.onchange=update;
+  for(const [key,control] of [['admission',admission],['price',price],['age',age]]) {
+    if([...control.options].some(o=>o.value===params.get(key))) control.value=params.get(key);
+  }
+  render();query.oninput=category.onchange=period.onchange=admission.onchange=price.onchange=age.onchange=update;
 }
 document.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'){event.preventDefault();query.focus()}});
 start().catch(()=>{count.replaceChildren('The index could not load. ',Object.assign(document.createElement('a'),{textContent:'Open Summit week',href:'summit-2026.html'}));});

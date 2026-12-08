@@ -1,0 +1,23 @@
+# Public source distribution. Add new source files here when adding features.
+# Files only; never include secrets, workspace data, or generated downloads.
+.gitignore
+.replit
+Dockerfile
+LICENSE
+README.md
+replit.md
+scripts/release.sh
+scripts/source-files.txt
+scripts/validate.mjs
+research/Dockerfile
+research/README.md
+research/research.py
+dist/calendar.js
+dist/events.json
+dist/index.html
+dist/nk-system.css
+dist/social-preview.png
+dist/social-preview.svg
+dist/summit-2026.html
+dist/summit-theme.css
+dist/system.html

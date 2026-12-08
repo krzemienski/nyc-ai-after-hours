@@ -1,0 +1,3 @@
+- [Calendar preferences](calendar-editorial-preferences.md) — prioritize orchestration, workflows, plugins, and skills; use true-black surfaces without gradients.
+- [Event source verification](event-source-verification.md) — extracted text can omit years/timezones; verify metadata, and hold contradictory logistics rather than guessing.
+- [No CI workflows](no-ci-workflows.md) — never add or run GitHub Actions or any CI; researcher runs locally or via a future separate dashboard branch.

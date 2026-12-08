@@ -1,0 +1,3 @@
+claude-agent-sdk==0.2.190
+# Security pin for the SDK's transitive multipart parser; all reported fixes require >=0.0.31.
+python-multipart==0.0.34

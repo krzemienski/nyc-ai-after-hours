@@ -1,0 +1,592 @@
+{
+  "research_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2027-03-06",
+    "timezone": "America/New_York"
+  },
+  "method": "Direct organizer and registration authority governs event logistics; snippets are leads only. URL-deduplicated primary registry; duplicates retained as separate fetch snapshots.",
+  "sources": {
+    "communities-01-ai-tinkerers-dec-2026": {
+      "key": "communities-01-ai-tinkerers-dec-2026",
+      "title": "AI Agents in Production Demo Day ft. Sona. Spotlight: Restaurant and Retail AI [AI Tinkerers - New York City]",
+      "url": "https://nyc.aitinkerers.org/p/ai-agents-in-production-demo-day-ft-sona-spotlight-restaurant-and-retail-ai",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/communities-01-ai-tinkerers-dec-2026.md"
+      ],
+      "aliases": [
+        "communities-01-ai-tinkerers-dec-2026"
+      ]
+    },
+    "communities-02-amerihac-haskell": {
+      "key": "communities-02-amerihac-haskell",
+      "title": "AmeriHac 2027",
+      "url": "https://haskell.foundation/events/2027-amerihac.html",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/communities-02-amerihac-haskell.md"
+      ],
+      "aliases": [
+        "communities-02-amerihac-haskell"
+      ]
+    },
+    "communities-03-ai-socratic-jan": {
+      "key": "communities-03-ai-socratic-jan",
+      "title": "AI Socratic January | AI Socratic",
+      "url": "https://aisocratic.org/events/ai-socratic-january",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/communities-03-ai-socratic-jan.md",
+        "research/sources/creative-06-ai-socratic-january.md",
+        "research/sources/skills-03-ai-socratic-january.md"
+      ],
+      "aliases": [
+        "communities-03-ai-socratic-jan",
+        "creative-06-ai-socratic-january",
+        "skills-03-ai-socratic-january"
+      ]
+    },
+    "communities-04-ai-socratic-feb": {
+      "key": "communities-04-ai-socratic-feb",
+      "title": "AI Socratic February | AI Socratic",
+      "url": "https://aisocratic.org/events/ai-socratic-february",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/communities-04-ai-socratic-feb.md",
+        "research/sources/skills-09-ai-socratic-february.md"
+      ],
+      "aliases": [
+        "communities-04-ai-socratic-feb",
+        "skills-09-ai-socratic-february"
+      ]
+    },
+    "communities-05-columbia-devfest": {
+      "key": "communities-05-columbia-devfest",
+      "title": "Columbia DevFest 2027: DevFest is an annual hackathon held at Columbia University. - Devpost",
+      "url": "https://columbia-devfest-2027.devpost.com/",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/communities-05-columbia-devfest.md"
+      ],
+      "aliases": [
+        "communities-05-columbia-devfest"
+      ]
+    },
+    "communities-06-nyu-calendar": {
+      "key": "communities-06-nyu-calendar",
+      "title": "Events & Community",
+      "url": "https://www.nyu.edu/life/information-technology/artificial-intelligence-at-nyu/learn-explore/events.html",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 1,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/communities-06-nyu-calendar.md"
+      ],
+      "aliases": [
+        "communities-06-nyu-calendar"
+      ]
+    },
+    "creative-01-december-content-creators-meetup": {
+      "key": "creative-01-december-content-creators-meetup",
+      "title": "NYC Content Creators: December Holiday Meetup, Sat, Dec 12, 2026, 3:00 PM   | Meetup",
+      "url": "https://www.meetup.com/content-creators-exchange-of-new-york/events/317602492",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-01-december-content-creators-meetup.md"
+      ],
+      "aliases": [
+        "creative-01-december-content-creators-meetup"
+      ]
+    },
+    "creative-02-january-creatives-mixer": {
+      "key": "creative-02-january-creatives-mixer",
+      "title": "NYC Creatives Mixer: Fashion · Film · Music · Creators · Founders Tickets, Thursday, January 28, 2027  •  7 PM - 10 PM | Eventbrite",
+      "url": "https://www.eventbrite.com/e/nyc-creatives-mixer-fashion-film-music-creators-founders-tickets-2005159273364",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-02-january-creatives-mixer.md",
+        "research/sources/editor-creatives.md",
+        "research/sources/editor-registration-metadata.md"
+      ],
+      "aliases": [
+        "creative-02-january-creatives-mixer",
+        "editor-creatives"
+      ]
+    },
+    "creative-03-february-digiday-creators": {
+      "key": "creative-03-february-digiday-creators",
+      "title": "Digiday Creator Strategies - Digiday",
+      "url": "https://digiday.com/events/creator-strategies-feb-2027",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-03-february-digiday-creators.md"
+      ],
+      "aliases": [
+        "creative-03-february-digiday-creators"
+      ]
+    },
+    "creative-04-film-lab-cohort": {
+      "key": "creative-04-film-lab-cohort",
+      "title": "Labs & Screenings | Cohort",
+      "url": "https://cohortnyc.com/events",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-04-film-lab-cohort.md"
+      ],
+      "aliases": [
+        "creative-04-film-lab-cohort"
+      ]
+    },
+    "creative-05-winter-film-festival": {
+      "key": "creative-05-winter-film-festival",
+      "title": "Winter Film Fest 2027 Opens for Submissions | Winter Film Festival",
+      "url": "https://winterfilmfest.org/wff2027/wff27-info/winter-film-fest-2027-opens-for-submissions",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-05-winter-film-festival.md"
+      ],
+      "aliases": [
+        "creative-05-winter-film-festival"
+      ]
+    },
+    "creative-07-nyicff-dates": {
+      "key": "creative-07-nyicff-dates",
+      "title": "Announcing the 2027 Festival Dates! | New York Int'l Children's Film Festival",
+      "url": "https://nyicff.org/announcing-the-2027-festival-dates",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-07-nyicff-dates.md"
+      ],
+      "aliases": [
+        "creative-07-nyicff-dates"
+      ]
+    },
+    "creative-08-cohort-film-lab": {
+      "key": "creative-08-cohort-film-lab",
+      "title": "Cohort Film Lab New York, NY | Make a Short Film Together",
+      "url": "https://cohortnyc.com/cities/nyc/film-lab",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-08-cohort-film-lab.md"
+      ],
+      "aliases": [
+        "creative-08-cohort-film-lab"
+      ]
+    },
+    "creative-09-v9-film-lab-direct": {
+      "key": "creative-09-v9-film-lab-direct",
+      "title": "NYC V9 Film Lab - Film Lab | Cohort",
+      "url": "https://cohortnyc.com/events/nyc-v9-film-lab",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-09-v9-film-lab-direct.md",
+        "research/sources/editor-v9-lab.md"
+      ],
+      "aliases": [
+        "creative-09-v9-film-lab-direct",
+        "editor-v9-lab"
+      ]
+    },
+    "creative-10-v9-screening-direct": {
+      "key": "creative-10-v9-screening-direct",
+      "title": "NYC V9 Film Lab Screening | Cohort",
+      "url": "https://cohortnyc.com/events/nyc-v9-film-lab-screening-87ce45f4",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-10-v9-screening-direct.md"
+      ],
+      "aliases": [
+        "creative-10-v9-screening-direct"
+      ]
+    },
+    "creative-11-v8-screening-direct": {
+      "key": "creative-11-v8-screening-direct",
+      "title": "NYC V8 Film Lab Screening | Cohort",
+      "url": "https://cohortnyc.com/events/e408b8a5-4e23-4a64-9519-807bdd8d5d74",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/creative-11-v8-screening-direct.md"
+      ],
+      "aliases": [
+        "creative-11-v8-screening-direct"
+      ]
+    },
+    "editor-agentathon-registration": {
+      "key": "editor-agentathon-registration",
+      "title": "NYC Agent-a-thon for the Environment · Luma",
+      "url": "https://luma.com/18z44l4z",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/editor-agentathon-registration.md"
+      ],
+      "aliases": [
+        "editor-agentathon-registration"
+      ]
+    },
+    "editor-amerihac-registration": {
+      "key": "editor-amerihac-registration",
+      "title": "AmeriHac 2027 Tickets, Multiple dates | Eventbrite",
+      "url": "https://www.eventbrite.com/e/amerihac-2027-tickets-2003438356054",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/editor-amerihac-registration.md",
+        "research/sources/gapfill-summit-02-amerihac-eventbrite.md",
+        "research/sources/editor-registration-metadata.md"
+      ],
+      "aliases": [
+        "editor-amerihac-registration",
+        "gapfill-summit-02-amerihac-eventbrite"
+      ]
+    },
+    "editor-build-agent": {
+      "key": "editor-build-agent",
+      "title": "Build Your First AI Agent Tickets, Tuesday, December 15  •  6:30 PM - 8:30 PM | Eventbrite",
+      "url": "https://www.eventbrite.com/e/build-your-first-ai-agent-tickets-2004279732634",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/editor-build-agent.md",
+        "research/sources/workflows-01-build-your-first-ai-agent-eventbrite.md",
+        "research/sources/editor-registration-metadata.md",
+        "research/sources/editor-build-agent-year-check.md"
+      ],
+      "aliases": [
+        "editor-build-agent",
+        "workflows-01-build-your-first-ai-agent-eventbrite"
+      ]
+    },
+    "editor-daplab-registration": {
+      "key": "editor-daplab-registration",
+      "title": "DAPLab Showcase: AI Agents for Work Tickets, Tuesday, February 2, 2027  •  9 AM - 4:30 PM | Eventbrite",
+      "url": "https://www.eventbrite.com/e/daplab-showcase-ai-agents-for-work-tickets-2004285295272",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/editor-daplab-registration.md",
+        "research/sources/editor-registration-metadata.md"
+      ],
+      "aliases": [
+        "editor-daplab-registration"
+      ]
+    },
+    "editor-debug-table": {
+      "key": "editor-debug-table",
+      "title": "The Debug Table: Build Night + Claude MCP Demo · Luma",
+      "url": "https://luma.com/1v66yhh0",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/editor-debug-table.md",
+        "research/sources/skills-07-debug-table-registration.md",
+        "research/sources/editor-registration-metadata.md"
+      ],
+      "aliases": [
+        "editor-debug-table",
+        "skills-07-debug-table-registration"
+      ]
+    },
+    "editor-production": {
+      "key": "editor-production",
+      "title": "AI in production: what it really takes | Tech New York Advocates",
+      "url": "https://technewyorkadvocates.com/events/february-meetup-2027",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/editor-production.md",
+        "research/sources/orchestration-03-tnya-production-agents.md"
+      ],
+      "aliases": [
+        "editor-production",
+        "orchestration-03-tnya-production-agents"
+      ]
+    },
+    "editor-production-registration": {
+      "key": "editor-production-registration",
+      "title": "Join free | Tech New York Advocates",
+      "url": "https://technewyorkadvocates.com/join",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/editor-production-registration.md"
+      ],
+      "aliases": [
+        "editor-production-registration"
+      ]
+    },
+    "gapfill-later-01-columbia-devfest-rules": {
+      "key": "gapfill-later-01-columbia-devfest-rules",
+      "title": "Columbia DevFest 2027: DevFest is an annual hackathon held at Columbia University. - Devpost",
+      "url": "https://columbia-devfest-2027.devpost.com/rules",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/gapfill-later-01-columbia-devfest-rules.md"
+      ],
+      "aliases": [
+        "gapfill-later-01-columbia-devfest-rules"
+      ]
+    },
+    "gapfill-later-02-agentic-ai-summit": {
+      "key": "gapfill-later-02-agentic-ai-summit",
+      "title": "The Agentic AI Enterprise Summit 2027 - Agenda | New York City, Feb 25–26",
+      "url": "https://www.wisdomevents.us/agentic-ai-enterprise-summit-2026-agenda",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/gapfill-later-02-agentic-ai-summit.md",
+        "research/sources/gapfill-summit-01-wisdom-enterprise-summit.md"
+      ],
+      "aliases": [
+        "gapfill-later-02-agentic-ai-summit",
+        "gapfill-summit-01-wisdom-enterprise-summit"
+      ]
+    },
+    "orchestration-01-qcon-langchain-sre": {
+      "key": "orchestration-01-qcon-langchain-sre",
+      "title": "QCon AI New York 2026 | Building Agents for Production: Lessons from a LangChain SRE Agent in Production",
+      "url": "https://newyork.qcon.ai/presentation/newyork2026/building-agents-production-lessons-langchain-sre-agent-production",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/orchestration-01-qcon-langchain-sre.md"
+      ],
+      "aliases": [
+        "orchestration-01-qcon-langchain-sre"
+      ]
+    },
+    "orchestration-02-daplab-trustworthy-agents": {
+      "key": "orchestration-02-daplab-trustworthy-agents",
+      "title": "Trustworthy Agents for 2027 - DAPLab Showcase, February 2027",
+      "url": "https://daplab.cs.columbia.edu/workshop/2027-02",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 1,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/orchestration-02-daplab-trustworthy-agents.md"
+      ],
+      "aliases": [
+        "orchestration-02-daplab-trustworthy-agents"
+      ]
+    },
+    "skills-01-building-with-claude": {
+      "key": "skills-01-building-with-claude",
+      "title": "Building with Claude | AI Socratic",
+      "url": "https://aisocratic.org/events/812830ed-3acc-439e-b8ab-8eb603453996",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/skills-01-building-with-claude.md"
+      ],
+      "aliases": [
+        "skills-01-building-with-claude"
+      ]
+    },
+    "skills-02-debug-table-mcp-demo": {
+      "key": "skills-02-debug-table-mcp-demo",
+      "title": "The Debug Table: Build Night + Claude MCP Demo – New York, Jan 13, 2027",
+      "url": "https://allai.events/event/the-debug-table-build-night--claude-mcp-demo-2",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/skills-02-debug-table-mcp-demo.md"
+      ],
+      "aliases": [
+        "skills-02-debug-table-mcp-demo"
+      ]
+    },
+    "skills-04-mcp-agents-skills-february": {
+      "key": "skills-04-mcp-agents-skills-february",
+      "title": "MCP/Agents/Skills Meetup - February 25, 2027",
+      "url": "https://voxel51.com/events/mcp-agents-skills-meetup-february-25-2027",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/skills-04-mcp-agents-skills-february.md"
+      ],
+      "aliases": [
+        "skills-04-mcp-agents-skills-february"
+      ]
+    },
+    "skills-05-ai-context-new-york": {
+      "key": "skills-05-ai-context-new-york",
+      "title": "AI Context New York 2027",
+      "url": "https://www.aicontextseries.com/new-york",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/skills-05-ai-context-new-york.md"
+      ],
+      "aliases": [
+        "skills-05-ai-context-new-york"
+      ]
+    },
+    "skills-06-claude-community-nyc": {
+      "key": "skills-06-claude-community-nyc",
+      "title": "Claude Community NYC | Claude Meetups Across New York City",
+      "url": "https://claudecommunitynyc.com/",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/skills-06-claude-community-nyc.md"
+      ],
+      "aliases": [
+        "skills-06-claude-community-nyc"
+      ]
+    },
+    "skills-08-building-with-claude-rsvp": {
+      "key": "skills-08-building-with-claude-rsvp",
+      "title": "Building with Claude, Sat, Dec 12, 2026, 11:00 AM   | Meetup",
+      "url": "https://www.meetup.com/building-with-claude-jersey-city/events/317024486",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/skills-08-building-with-claude-rsvp.md"
+      ],
+      "aliases": [
+        "skills-08-building-with-claude-rsvp"
+      ]
+    },
+    "skills-10-ai-socratic-march": {
+      "key": "skills-10-ai-socratic-march",
+      "title": "AI Socratic March | AI Socratic",
+      "url": "https://aisocratic.org/events/ai-socratic-march",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/skills-10-ai-socratic-march.md"
+      ],
+      "aliases": [
+        "skills-10-ai-socratic-march"
+      ]
+    },
+    "workflows-02-environmental-agentathon-organizer": {
+      "key": "workflows-02-environmental-agentathon-organizer",
+      "title": "NYC Environmental Agent-a-thon | Feb 20, 2027",
+      "url": "https://programearth.org/companies/hackathons/nyc-agent-a-thon",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/workflows-02-environmental-agentathon-organizer.md"
+      ],
+      "aliases": [
+        "workflows-02-environmental-agentathon-organizer"
+      ]
+    },
+    "workflows-03-nyc-ai-events-listing": {
+      "key": "workflows-03-nyc-ai-events-listing",
+      "title": "Build Your First AI Agent | New York City AI Events",
+      "url": "https://www.newyorkcityaievents.com/events/build-your-first-ai-agent-nyc-ai-107",
+      "publication_date": null,
+      "checked": "2026-12-07",
+      "tier": 3,
+      "authority": "Organizer/registration primary for logistics; directories are discovery only",
+      "evidence_paths": [
+        "research/sources/workflows-03-nyc-ai-events-listing.md"
+      ],
+      "aliases": [
+        "workflows-03-nyc-ai-events-listing"
+      ]
+    }
+  },
+  "search_ledgers": [
+    "research/sources/communities-snippets.md",
+    "research/sources/creative-snippets.md",
+    "research/sources/gapfill-later-search-log.md",
+    "research/sources/gapfill-later-snippets.md",
+    "research/sources/gapfill-summit-snippets.md",
+    "research/sources/orchestration-snippets.md",
+    "research/sources/skills-search-log.md",
+    "research/sources/skills-snippets.md",
+    "research/sources/workflows-searches.md",
+    "research/sources/workflows-snippets.md"
+  ],
+  "supplemental_evidence": [
+    "research/sources/editor-registration-metadata.md"
+  ]
+}

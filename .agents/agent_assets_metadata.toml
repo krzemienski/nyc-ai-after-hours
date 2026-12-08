@@ -1,0 +1,44 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "R-jCVYa2QCTZWdln3cCQp"
+uri = "file://research/notes.md"
+type = "text"
+title = "NYC event research notes"
+description = "Research scope, baseline, coverage checklist and findings."
+logical_id = "29ece304-4ee0-4ecc-a6be-24cd43926678"
+content_hash = "sha256:2308497c55cead8f6e1575ff17f7139f5cca55a31f751e86b4bfcaf2ae6fae84"
+size = 2821
+mtime_ms = 1796639716167
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:c6a917b4-a10d-464a-b9bd-c6d1fbccdf54/29ece304-4ee0-4ecc-a6be-24cd43926678/583c7ceb-e708-444e-80f7-ea2077ae39ce"
+storage_version_token = "1796639731464951"
+content_type = "text/markdown"
+
+[[outputs]]
+id = "p8a7Es9tQmTE9L4bE1Tcs"
+uri = "file://research/nyc-discovery-2026-12-07.md"
+type = "text"
+title = "NYC event discovery report"
+description = "Five published additions, 36 checked sources, coverage gaps, rejections and verification limits."
+logical_id = "5f75eb4e-85ac-45c0-ac84-ff1d2010c793"
+content_hash = "sha256:a89b7abd0e3e0a50fb0ab8916f951fa445f623c2f7175d19e4269d74c5c7c4eb"
+size = 29549
+mtime_ms = 1796640396734
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:c6a917b4-a10d-464a-b9bd-c6d1fbccdf54/5f75eb4e-85ac-45c0-ac84-ff1d2010c793/0f1a675f-1dca-44cf-bc71-4c62fea75c1c"
+storage_version_token = "1796640440859034"
+content_type = "text/markdown"
+
+[[outputs]]
+id = "oMy87VJTf8JINknrKWREG"
+uri = "file://research/editorial-review-2026-12-07.md"
+type = "text"
+title = "Event verification and publication ledger"
+description = "Exact before/after counts and source-backed decisions for published, held and rejected events."
+logical_id = "96a96fae-339c-4b71-85a3-0a3fbe34455f"
+content_hash = "sha256:7560e6e7fbcaef869bc2abae2356a649da42eed0ac53a2006b1edab5b3f669d5"
+size = 11429
+mtime_ms = 1796640339598
+storage_uri = "gcs://replit-rams-assets-picard/rams/assets/repl:c6a917b4-a10d-464a-b9bd-c6d1fbccdf54/96a96fae-339c-4b71-85a3-0a3fbe34455f/e2f97160-9eaa-4d53-8c60-4727dec275d9"
+storage_version_token = "1796640441360075"
+content_type = "text/markdown"
