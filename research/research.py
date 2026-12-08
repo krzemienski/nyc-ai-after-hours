@@ -266,8 +266,8 @@ async def run(args):
         return 0
     if not args.approve_cost:
         raise ValueError("Paid research is disabled. Review --plan, obtain budget approval, then use --approve-cost.")
-    if not os.getenv("ANTHROPIC_API_KEY"):
-        raise RuntimeError("Configure ANTHROPIC_API_KEY using Replit Secrets before paid research.")
+    if not (os.getenv("ANTHROPIC_AUTH_TOKEN") or os.getenv("ANTHROPIC_API_KEY")):
+        raise RuntimeError("Configure ANTHROPIC_AUTH_TOKEN or ANTHROPIC_API_KEY using Replit Secrets before paid research.")
     args.output.mkdir(parents=True, exist_ok=True)
     semaphore = asyncio.Semaphore(args.concurrency)
     LOG.info("Starting bounded research: %s", json.dumps(plan))
@@ -359,7 +359,10 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=Path("research-output"))
     parser.add_argument("--days", type=int, choices=range(1, 367), metavar="1-366", default=90)
     parser.add_argument("--beat", action="append", choices=BEATS)
-    parser.add_argument("--model", default=os.environ.get("CLAUDE_MODEL", "sonnet"))
+    parser.add_argument(
+        "--model",
+        default=os.environ.get("ANTHROPIC_MODEL") or os.environ.get("CLAUDE_MODEL") or "sonnet",
+    )
     parser.add_argument("--slice-days", type=int, choices=range(1, 91), default=30)
     parser.add_argument("--searches", type=int, choices=range(1, 21), default=5)
     parser.add_argument("--pages", type=int, choices=range(1, 11), default=2)

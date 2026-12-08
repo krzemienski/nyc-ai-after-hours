@@ -164,7 +164,12 @@
     state.status = data;
 
     const keyEl = $('stat-key');
-    keyEl.textContent = data.has_api_key ? 'Configured in env' : 'Not set in env';
+    if (data.has_api_key) {
+      const host = data.base_url ? ` · ${data.base_url.replace(/^https?:\/\//, '')}` : '';
+      keyEl.textContent = `${data.auth_var || 'Configured'}${host}`;
+    } else {
+      keyEl.textContent = 'Not set in env';
+    }
     keyEl.className = `stat-value ${data.has_api_key ? 'ok' : 'warn'}`;
 
     const sdkEl = $('stat-sdk');

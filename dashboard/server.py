@@ -122,7 +122,8 @@ def build_cli_args(body: dict, *, plan_only: bool) -> list[str]:
     if not 0 < budget <= 1000:
         raise ValueError("total_budget_usd must be between 0.01 and 1000")
 
-    model = str(body.get("model") or os.environ.get("CLAUDE_MODEL", "sonnet")).strip()
+    default_model = os.environ.get("ANTHROPIC_MODEL") or os.environ.get("CLAUDE_MODEL") or "sonnet"
+    model = str(body.get("model") or default_model).strip()
     if not model or len(model) > 100 or not re.match(r"^[A-Za-z0-9._:/-]+$", model):
         raise ValueError("Invalid model identifier")
 
@@ -418,13 +419,25 @@ class DashboardHandler(BaseHTTPRequestHandler):
             catalog = read_catalog()
             batches = list_batches()
             pending_total = sum(b["pending_count"] for b in batches)
+            auth_var = (
+                "ANTHROPIC_AUTH_TOKEN"
+                if os.getenv("ANTHROPIC_AUTH_TOKEN")
+                else ("ANTHROPIC_API_KEY" if os.getenv("ANTHROPIC_API_KEY") else None)
+            )
+            default_model = (
+                os.environ.get("ANTHROPIC_MODEL")
+                or os.environ.get("CLAUDE_MODEL")
+                or "sonnet"
+            )
             self._send_json(
                 HTTPStatus.OK,
                 {
-                    "has_api_key": bool(os.getenv("ANTHROPIC_API_KEY")),
+                    "has_api_key": bool(auth_var),
+                    "auth_var": auth_var,
+                    "base_url": os.environ.get("ANTHROPIC_BASE_URL", ""),
                     "has_sdk": bool(importlib.util.find_spec("claude_agent_sdk")),
                     "python_version": sys.version.split()[0],
-                    "default_model": os.environ.get("CLAUDE_MODEL", "sonnet"),
+                    "default_model": default_model,
                     "catalog_count": len(catalog),
                     "batch_count": len(batches),
                     "pending_count": pending_total,
@@ -508,10 +521,10 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     {"error": "Explicit cost approval is required before running the Claude Agent SDK researcher."},
                 )
                 return
-            if not os.getenv("ANTHROPIC_API_KEY"):
+            if not (os.getenv("ANTHROPIC_AUTH_TOKEN") or os.getenv("ANTHROPIC_API_KEY")):
                 self._send_json(
                     HTTPStatus.BAD_REQUEST,
-                    {"error": "ANTHROPIC_API_KEY is not set in the environment. Set it locally or in Replit Secrets before starting a paid run."},
+                    {"error": "Neither ANTHROPIC_AUTH_TOKEN nor ANTHROPIC_API_KEY is set in the environment. Set one locally or in Replit Secrets before starting a paid run."},
                 )
                 return
             if not importlib.util.find_spec("claude_agent_sdk"):
