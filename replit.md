@@ -1,10 +1,12 @@
 # Running on Replit
 
-The public site is a static site in `dist/`. The Replit `Start application`
-workflow serves that directory on port 5000 with Python's built-in HTTP server:
+The public site is a static site in `dist/`. On the `research-dashboard` branch,
+the Replit `Start application` workflow rebuilds source downloads and serves
+both the public calendar (`/`) and the Researcher Dashboard (`/dashboard`) on
+port 5000:
 
 ```sh
-sh scripts/release.sh && python3 -m http.server 5000 --directory dist --bind 0.0.0.0
+sh scripts/release.sh && python3 dashboard/server.py
 ```
 
 Use the Replit preview to open the site. No package installation, Docker, or

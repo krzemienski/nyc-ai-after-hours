@@ -151,6 +151,7 @@ async def agent_pass(prompt, schema, args, budget, audit):
 async def discover(beat, first, last, args, budget, semaphore):
     report = {"beat": beat, "from": first.isoformat(), "through": last.isoformat(),
               "stages": {}, "leads": [], "events": [], "rejected": [], "gaps": []}
+    extra_focus = f" Additional editorial focus: {args.prompt.strip()}" if getattr(args, "prompt", "") and args.prompt.strip() else ""
     discovery_prompt = (
         f"Discover dated NYC in-person events about {BEATS[beat]} from {first} "
         f"through {last} inclusive. Target {args.searches} varied searches across "
@@ -160,6 +161,7 @@ async def discover(beat, first, last, args, budget, semaphore):
         f"{args.leads_per_cell} promising direct event URLs; no minimum. "
         "Distinguish undated communities from dated leads. Report gaps explicitly. "
         "This is discovery only: do not present snippet facts as verified logistics."
+        + extra_focus
     )
     async with semaphore:
         for stage in ("discovery", "verification"):
@@ -257,7 +259,8 @@ async def run(args):
             "per_call_budget_usd": budget, "concurrency": args.concurrency,
             "max_turns_per_call": args.max_turns, "timeout_seconds_per_call": args.timeout_seconds,
             "search_target_per_cell": args.searches, "page_target_per_platform": args.pages,
-            "lead_limit_per_cell": args.leads_per_cell, "model": args.model}
+            "lead_limit_per_cell": args.leads_per_cell, "model": args.model,
+            "prompt": (args.prompt or "").strip()}
     if args.plan:
         print(json.dumps(plan, indent=2))
         return 0
@@ -365,6 +368,7 @@ if __name__ == "__main__":
     parser.add_argument("--max-turns", type=int, choices=range(4, 101), default=32)
     parser.add_argument("--timeout-seconds", type=int, choices=range(30, 3601), default=600)
     parser.add_argument("--total-budget-usd", type=float, default=12.0)
+    parser.add_argument("--prompt", default="", help="Optional additional editorial focus appended to discovery prompts")
     parser.add_argument("--approve-cost", action="store_true", help="Explicit permission to incur the planned provider charges")
     parser.add_argument("--plan", action="store_true", help="Print limits and coverage without SDK import, credentials or charges")
     try:

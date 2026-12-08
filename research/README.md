@@ -5,6 +5,20 @@ calendar**. Seven selectable beats cover orchestration, workflows, MCP/plugins/
 skills, builders, video engineering, creators and socials. Each beat is searched
 in bounded date slices so later months are not crowded out by this week's events.
 
+## Researcher GUI (this branch)
+
+To configure beats, custom prompts, and budgets in a browser, stream live runs,
+and review/approve candidates into `dist/events.json`:
+
+```sh
+python3 dashboard/server.py
+```
+
+Open `/dashboard` for the Researcher Dashboard (and `/` for the public
+calendar). Set `ANTHROPIC_API_KEY` in your own environment (or Replit Secrets)
+and install `research/requirements.txt` before starting a paid run. Zero-cost
+`--plan` previews work without credentials or the SDK.
+
 ## Native Replit use (no Docker required)
 
 From the project root, install the declared dependency with the project's Python
@@ -56,6 +70,7 @@ the available web research tools; see [the evidence report](nyc-discovery-2026-1
 | `--timeout-seconds` | 600 | Wall-clock timeout per stage |
 | `--concurrency` | 2 | Maximum active cells |
 | `--total-budget-usd` | 12 | Total allocated SDK budget, split across all stages |
+| `--prompt` | empty | Optional additional editorial focus appended to discovery prompts |
 | `--model` | `sonnet` | Existing SDK alias; `CLAUDE_MODEL` also supported |
 | `--catalog` | `dist/events.json` | Read-only baseline |
 | `--output` | `research-output` | Private local batch/evidence destination |

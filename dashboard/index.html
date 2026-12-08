@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Researcher Dashboard · NYC AI After Hours</title>
+  <link rel="stylesheet" href="/dashboard/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="top">
+    <div class="shell">
+      <a class="brand" href="/dashboard"><b>NK</b>&nbsp;/ RESEARCHER DASHBOARD</a>
+      <nav aria-label="Dashboard navigation">
+        <a href="/">Public calendar</a>
+        <a href="/summit-2026.html">Summit week</a>
+        <a href="/system.html">Design system</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main" class="shell">
+    <header class="dash-hero">
+      <div>
+        <div class="kicker">CLAUDE AGENT SDK / LOCAL EDITORIAL CONTROL</div>
+        <h1>Researcher<br><span>Dashboard.</span></h1>
+        <p>Configure topical beats, custom prompts, and budgets for the Claude Agent SDK researcher, inspect live runs, and review verified candidates before publishing to the static calendar. No CI—runs locally with your own environment variables.</p>
+      </div>
+      <aside class="feature">
+        <div class="micro">EDITORIAL GATE · MANUAL APPROVAL ONLY</div>
+        <a href="/">Open live calendar</a>
+        <small>Candidates are written to research-output/ as pending JSON. Nothing enters dist/events.json until you approve it here.</small>
+      </aside>
+    </header>
+
+    <section class="status-strip" aria-label="Environment readiness">
+      <div class="stat-box">
+        <span class="stat-label">Anthropic API key</span>
+        <span id="stat-key" class="stat-value">Checking…</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Claude Agent SDK</span>
+        <span id="stat-sdk" class="stat-value">Checking…</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Published catalog</span>
+        <span id="stat-catalog" class="stat-value data">–</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Review queue</span>
+        <span id="stat-queue" class="stat-value">–</span>
+      </div>
+    </section>
+
+    <div class="tabs" role="tablist" aria-label="Dashboard sections">
+      <button class="tab-btn" role="tab" id="tab-run" aria-selected="true" aria-controls="panel-run" type="button">1. Run researcher</button>
+      <button class="tab-btn" role="tab" id="tab-review" aria-selected="false" aria-controls="panel-review" type="button">2. Review queue</button>
+      <button class="tab-btn" role="tab" id="tab-catalog" aria-selected="false" aria-controls="panel-catalog" type="button">3. Live catalog</button>
+    </div>
+
+    <section id="panel-run" role="tabpanel" aria-labelledby="tab-run">
+      <div class="panel-grid">
+        <div class="box">
+          <h2>Configure Claude Agent SDK run</h2>
+          <p class="subcopy">Select beats, date window, budget, and an optional custom focus prompt. Always preview the zero-cost plan first.</p>
+
+          <form id="run-form">
+            <div class="actions-row" style="margin-top:0;margin-bottom:.4rem">
+              <span class="stat-label">Topical beats</span>
+              <button class="btn" type="button" id="beats-priority">Priority AI beats</button>
+              <button class="btn" type="button" id="beats-all">Select all</button>
+            </div>
+            <div id="beats-grid" class="beat-grid"></div>
+
+            <div class="field" style="margin-bottom:1rem">
+              <label for="custom-prompt">Custom discovery prompt (optional)</label>
+              <textarea id="custom-prompt" placeholder="Example: Focus on hands-on multi-agent orchestration workshops, MCP server demos, Claude Code plugin sessions, and workflow engineering meetups in Manhattan and Brooklyn."></textarea>
+            </div>
+
+            <div class="field-grid">
+              <div class="field">
+                <label for="days">Window (days)</label>
+                <input id="days" type="number" min="1" max="366" value="90">
+              </div>
+              <div class="field">
+                <label for="slice-days">Slice (days)</label>
+                <input id="slice-days" type="number" min="1" max="90" value="30">
+              </div>
+              <div class="field">
+                <label for="budget">Total budget (USD)</label>
+                <input id="budget" type="number" min="0.5" max="1000" step="0.5" value="12">
+              </div>
+              <div class="field">
+                <label for="searches">Searches / cell</label>
+                <input id="searches" type="number" min="1" max="20" value="5">
+              </div>
+              <div class="field">
+                <label for="leads">Lead limit / cell</label>
+                <input id="leads" type="number" min="1" max="100" value="20">
+              </div>
+              <div class="field">
+                <label for="model">Model</label>
+                <input id="model" type="text" value="sonnet">
+              </div>
+            </div>
+
+            <div class="cost-gate">
+              <input id="approve-cost" type="checkbox">
+              <label for="approve-cost">I approve incurring up to the configured Anthropic API budget for this Claude Agent SDK run (budget is an SDK target, not a guaranteed invoice cap).</label>
+            </div>
+
+            <div id="run-feedback" class="notice info" hidden></div>
+
+            <div class="actions-row">
+              <button class="btn primary" type="button" id="btn-plan">Preview plan (--plan)</button>
+              <button class="btn approve" type="submit" id="btn-run">Run researcher</button>
+              <button class="btn danger" type="button" id="btn-stop" hidden>Stop active run</button>
+            </div>
+          </form>
+
+          <h3>Equivalent local CLI command</h3>
+          <pre id="cli-preview" class="cli-box"></pre>
+        </div>
+
+        <div class="box">
+          <h2>Plan preview &amp; live run output</h2>
+          <p class="subcopy">Dry-run plans execute <code>research/research.py --plan</code> with zero API calls. Paid runs stream stdout/stderr here in real time.</p>
+
+          <div id="plan-container">
+            <div class="notice info">Click “Preview plan (--plan)” to inspect cells, date slices, and per-call budget before running.</div>
+          </div>
+
+          <h3>Run status &amp; logs</h3>
+          <div id="run-meta" class="subcopy">Idle — no active run.</div>
+          <pre id="run-logs" class="log-box">Waiting for a research run…</pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-review" role="tabpanel" aria-labelledby="tab-review" hidden>
+      <div class="box">
+        <h2>Editorial review queue</h2>
+        <p class="subcopy">Inspect saved JSON batches from <code>research-output/</code>. Verify each primary source and RSVP link before approving an event into <code>dist/events.json</code>.</p>
+
+        <div class="toolbar">
+          <div class="field">
+            <label for="batch-select">Research batch</label>
+            <select id="batch-select"></select>
+          </div>
+          <div class="field" style="max-width:220px">
+            <label for="status-filter">Review status</label>
+            <select id="status-filter">
+              <option value="pending">Pending only</option>
+              <option value="all">All candidates</option>
+              <option value="approved">Approved</option>
+              <option value="rejected">Rejected</option>
+            </select>
+          </div>
+          <button class="btn" type="button" id="btn-refresh-batches">Refresh batches</button>
+        </div>
+
+        <div id="batch-summary"></div>
+        <div id="candidate-list" class="candidate-list"></div>
+      </div>
+    </section>
+
+    <section id="panel-catalog" role="tabpanel" aria-labelledby="tab-catalog" hidden>
+      <div class="box">
+        <h2>Published catalog (dist/events.json)</h2>
+        <p class="subcopy">Live read of the events currently served on the public calendar. Approving a candidate in the Review queue adds it here immediately.</p>
+        <div class="toolbar">
+          <div class="field">
+            <label for="catalog-search">Filter catalog</label>
+            <input id="catalog-search" type="search" placeholder="Search title, category, venue, status…">
+          </div>
+          <button class="btn" type="button" id="btn-refresh-catalog">Refresh catalog</button>
+        </div>
+        <div id="catalog-count" class="subcopy"></div>
+        <div class="table-wrap">
+          <table class="catalog-table">
+            <thead>
+              <tr>
+                <th>Date &amp; time</th>
+                <th>Event</th>
+                <th>Category</th>
+                <th>Venue</th>
+                <th>Status</th>
+                <th>Checked</th>
+              </tr>
+            </thead>
+            <tbody id="catalog-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">
+      <span class="brand">NYC AI AFTER HOURS · RESEARCHER DASHBOARD</span>
+      <a href="/">Back to public calendar</a>
+    </div>
+  </footer>
+
+  <script defer src="/dashboard/app.js"></script>
+</body>
+</html>
