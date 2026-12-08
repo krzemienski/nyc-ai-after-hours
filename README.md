@@ -22,13 +22,11 @@ To regenerate it with ImageMagick:
 magick -background black dist/social-preview.svg dist/social-preview.png
 ```
 
-No production origin is configured for this project yet. Before public release,
-replace both `social-preview.png` metadata values in `dist/index.html` with the
-absolute HTTPS URL on the chosen public host. Add `og:url` and a canonical link
-for the calendar homepage using that same verified URL. Do not use a private
-development-preview URL: social crawlers must be able to retrieve both the page
-and image without signing in. After release, check a shared link in the target
-platform's preview inspector; platforms may cache earlier cards.
+The public site is https://nyc.withagents.dev/. `dist/index.html` uses that
+origin for its canonical link, `og:url`, and both `social-preview.png` image
+URLs. If the site moves, change all four values together. Social crawlers must
+retrieve the page and image without signing in. After a change, check a shared
+link in the target platform's preview inspector, because platforms cache cards.
 
 ## Contribute an event
 
