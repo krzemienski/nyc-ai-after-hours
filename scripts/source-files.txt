@@ -11,7 +11,9 @@ scripts/source-files.txt
 scripts/validate.mjs
 research/Dockerfile
 research/README.md
+research/requirements.txt
 research/research.py
+dist/analytics.js
 dist/calendar.js
 dist/events.json
 dist/index.html
