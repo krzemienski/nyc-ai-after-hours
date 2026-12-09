@@ -57,8 +57,9 @@ function render() {
     if(age.value==='exclude-21' && event.attendance.age==='21-plus') continue;
     if(age.value && age.value!=='exclude-21' && event.attendance.age!==age.value) continue;
     if(needle && ![event.title,event.description,event.venue,event.category,event.status,event.address].join(' ').toLowerCase().includes(needle)) continue;
-    if(!groups.has(event.date)) groups.set(event.date,[]);
-    groups.get(event.date).push([event,past]);
+    const day=!past && event.date<today ? today : event.date;
+    if(!groups.has(day)) groups.set(day,[]);
+    groups.get(day).push([event,past]);
   }
   results.replaceChildren();
   let total=0;
@@ -79,13 +80,10 @@ function update() {
 async function start(){
   const response=await fetch('events.json');
   if(!response.ok) throw Error('Catalog unavailable');
-  events=(await response.json()).sort((a,b)=>a.date.localeCompare(b.date));
   // Every value is editorial data, never inferred from prose or missing fields.
-  for(const event of events) {
-    for(const [field,labels] of Object.entries(attendanceLabels)) {
-      if(!Object.hasOwn(labels,event.attendance?.[field])) throw Error('Unreviewed attendance data');
-    }
-  }
+  // A record with an unreviewed attendance value is left out instead of taking the index down.
+  const reviewed=event=>Object.entries(attendanceLabels).every(([field,labels])=>Object.hasOwn(labels,event.attendance?.[field]));
+  events=(await response.json()).filter(reviewed).sort((a,b)=>a.date.localeCompare(b.date));
   for(const name of [...new Set(events.map(e=>e.category))].sort()) category.add(new Option(name,name));
   query.value=params.get('q')||'';
   if([...category.options].some(o=>o.value===params.get('category'))) category.value=params.get('category');
@@ -96,7 +94,7 @@ async function start(){
   render();query.oninput=category.onchange=period.onchange=admission.onchange=price.onchange=age.onchange=update;
 }
 document.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'){event.preventDefault();query.focus()}});
-start().catch(()=>{count.replaceChildren('The index could not load. ',Object.assign(document.createElement('a'),{textContent:'Open Summit week',href:'summit-2026.html'}));});
+start().catch(()=>{for(const control of [query,category,period,admission,price,age]) control.disabled=true;count.replaceChildren('The index could not load. ',Object.assign(document.createElement('a'),{textContent:'Try again',href:location.href}),' or ',Object.assign(document.createElement('a'),{textContent:'open Summit week',href:'summit-2026.html'}),'.');});
 if (/^#(?:week|pass|coffee|map|event-[\w-]+)$/.test(location.hash)) {
   location.replace('summit-2026.html' + location.hash);
 }
