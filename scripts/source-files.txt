@@ -18,6 +18,7 @@ dist/calendar.js
 dist/events.json
 dist/index.html
 dist/nk-system.css
+dist/privacy.html
 dist/social-preview.png
 dist/social-preview.svg
 dist/summit-2026.html

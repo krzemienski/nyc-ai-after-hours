@@ -1,8 +1,11 @@
 # Custom analytics
 
-Replit injects its analytics tracker when analytics is enabled in Publishing
-settings and the site is published or republished. Do not add a tracker script,
-website ID, or analytics credentials. Pageviews are automatic.
+Two services measure the site. Replit injects its analytics tracker when
+analytics is enabled in Publishing settings. Google Analytics 4 (G-CZSDM1X8YK)
+and the Google tag (GT-NBQQQ6CN) load from the `<head>` of `index.html`,
+`summit-2026.html` and `system.html`. `dist/privacy.html` describes both to
+visitors. When you add, remove or change a tracker or an event below, update
+`dist/privacy.html` in the same change.
 
 `dist/analytics.js` adds delegated interaction listeners on the calendar, Summit
 guide, and design-system page. It tolerates an absent tracker, synchronous errors,
