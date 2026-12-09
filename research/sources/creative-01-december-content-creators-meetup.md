@@ -56,7 +56,7 @@ Discord: [https://discord.gg/tC3mZtN92Z](https://discord.gg/tC3mZtN92Z)
 
 Instagram: [https://www.instagram.com/ccexnyc/](https://www.instagram.com/ccexnyc/)
 
-[![Google map of the user's next upcoming event's location](https://maps-googleapis.meetup.com/maps/api/staticmap?center=40.712784%2C+-74.01526&zoom=15&size=620x160&format=png&scale=1&key=AIzaSyBhcQiQISkjMBwLAugJj8V78nMPfitnr44&markers=color%3A0xF65858%7C40.712784%2C+-74.01526)](https://www.google.com/maps/search/?api=1&query=40.712784%2C%20-74.01526)
+[![Google map of the user's next upcoming event's location](https://maps-googleapis.meetup.com/maps/api/staticmap?center=40.712784%2C+-74.01526&zoom=15&size=620x160&format=png&scale=1&key=REDACTED_MEETUP_MAPS_KEY&markers=color%3A0xF65858%7C40.712784%2C+-74.01526)](https://www.google.com/maps/search/?api=1&query=40.712784%2C%20-74.01526)
 
 pinWithBottomCircle scribble
 
