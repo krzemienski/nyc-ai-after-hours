@@ -159,7 +159,7 @@
   },
   {
     "date": "2026-12-09",
-    "time": "5:30–8:30 pm",
+    "time": "5:30–9 pm",
     "title": "VAST × Tensormesh AI Infra Meetup",
     "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
     "venue": "VAST Data · Garment District",
@@ -168,7 +168,7 @@
     "description": "Arrive for snacks, hear engineers explain inference bottlenecks and KV caching, or prioritize the 7:45–8:30 happy hour.",
     "url": "https://luma.com/tmq4cg5u",
     "address": "240 W 37th St, 11th floor, New York, NY",
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   {
     "date": "2026-12-09",
@@ -302,7 +302,7 @@
   },
   {
     "date": "2026-12-10",
-    "time": "5:30–7 pm",
+    "time": "5:30–7:30 pm",
     "title": "Finance & Founders Social",
     "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
     "venue": "TEO Nomad",
@@ -311,7 +311,7 @@
     "description": "ANDX hosts tea, food and conversation about finance and digital assets. An easy early-evening alternative for two.",
     "url": "https://luma.com/qt8hipa5",
     "address": "135 W 29th St, New York, NY",
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   {
     "date": "2026-12-10",
@@ -395,7 +395,7 @@
   },
   {
     "date": "2026-12-13",
-    "time": "9 am–5:45 pm",
+    "time": "9 am–6 pm",
     "title": "Fifth Avenue Agentic Commerce Hack",
     "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
     "venue": "New York · address after approval",
@@ -404,7 +404,7 @@
     "description": "Build a shopping agent solo or with a team. Breakfast at 9, demos at 4, winners announced at 5:45.",
     "url": "https://luma.com/shop-hack-nyc",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   {
     "date": "2026-12-14",
