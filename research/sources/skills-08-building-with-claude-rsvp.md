@@ -34,7 +34,7 @@ starHalfFilledRegular icon\\
 
 ## Details   simpleHorizontalLine scribble
 
-[![Google map of the user's next upcoming event's location](https://maps-googleapis.meetup.com/maps/api/staticmap?center=40.718391%2C+-74.033592&zoom=15&size=620x160&format=png&scale=1&key=AIzaSyBhcQiQISkjMBwLAugJj8V78nMPfitnr44&markers=color%3A0xF65858%7C40.718391%2C+-74.033592)](https://www.google.com/maps/search/?api=1&query=40.718391%2C%20-74.033592)
+[![Google map of the user's next upcoming event's location](https://maps-googleapis.meetup.com/maps/api/staticmap?center=40.718391%2C+-74.033592&zoom=15&size=620x160&format=png&scale=1&key=REDACTED_MEETUP_MAPS_KEY&markers=color%3A0xF65858%7C40.718391%2C+-74.033592)](https://www.google.com/maps/search/?api=1&query=40.718391%2C%20-74.033592)
 
 pinWithBottomCircle scribble
 
