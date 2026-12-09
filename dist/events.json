@@ -78,17 +78,17 @@
     "checked": "2026-12-07"
   },
   {
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "time": "7–9 pm",
     "title": "Agentic Design Happy Hour",
     "attendance": {"registration":"waitlist","price":"free","age":"unconfirmed"},
     "venue": "Radegast Hall · Williamsburg",
     "category": "Social",
-    "status": "Free · waitlist",
+    "status": "Free · full; waitlist",
     "description": "A beer-hall conversation about design tools and interfaces for working with agents.",
     "url": "https://luma.com/5nrivk9w",
     "address": "Radegast Hall and Biergarten, Brooklyn, NY",
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   {
     "date": "2026-12-08",
@@ -174,14 +174,14 @@
     "date": "2026-12-09",
     "time": "5:30 pm",
     "title": "Coffeehouse by Ode with Anthropic",
-    "attendance": {"registration":"invite-only","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {"registration":"waitlist","price":"unconfirmed","age":"unconfirmed"},
     "venue": "Glasshouse Chelsea",
     "category": "Social",
-    "status": "Invite only · approval",
+    "status": "Invite only · full; waitlist",
     "description": "A Chelsea option with a tight check-in window. Arrive before doors close at 6 pm. Each guest needs a named confirmation.",
     "url": "https://luma.com/nabvpis9",
     "address": "545 W 25th St, New York, NY",
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   {
     "date": "2026-12-09",
@@ -265,14 +265,14 @@
     "date": "2026-12-10",
     "time": "5:30–8:30 pm",
     "title": "Pizza & Prompts",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {"registration":"waitlist","price":"free","age":"unconfirmed"},
     "venue": "Fabrik NYC · Tribeca",
     "category": "Social",
-    "status": "Free · approval",
+    "status": "Free · full; waitlist",
     "description": "Vonage’s casual builder night pairs pizza with a short agent demo and optional show-and-tell. Bring a project if you want feedback.",
     "url": "https://luma.com/lww8gmtp",
     "address": "12-16 Vestry St, 4th floor, New York, NY",
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   {
     "date": "2026-12-10",
