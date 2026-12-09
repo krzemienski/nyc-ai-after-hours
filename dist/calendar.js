@@ -32,13 +32,13 @@ function link(text, href) {
   a.href = url;
   return a;
 }
-function card(event) {
-  const node = element('article', '', 'record');
+function card(event, past) {
+  const node = element('article', '', 'record'+(past?' past':''));
   const closed = ['sold-out','waitlist'].includes(event.attendance.registration);
-  node.append(element('div', event.time+' · '+event.category,'meta'),element('h4',event.title),element('div',event.venue,'venue'),element('p',event.description),element('div',event.status,'status'+(closed?' warn':'')));
+  node.append(element('div', (past?'Past · ':'')+event.time+' · '+event.category,'meta'),element('h4',event.title),element('div',event.venue,'venue'),element('p',event.description),element('div',event.status,'status'+(closed?' warn':'')));
   const links=element('div','','links');
   node.append(element('div',Object.entries(attendanceLabels).map(([field,labels])=>labels[event.attendance[field]]).join(' · '),'meta'));
-  const action=actions[event.attendance.registration];
+  const action=past?'Host listing':actions[event.attendance.registration];
   links.append(link(action,event.url));
   if(event.address) links.append(link('Map','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(event.address)));
   if(event.source && event.source!==event.url) links.append(link('Source',event.source));
@@ -58,14 +58,14 @@ function render() {
     if(age.value && age.value!=='exclude-21' && event.attendance.age!==age.value) continue;
     if(needle && ![event.title,event.description,event.venue,event.category,event.status,event.address].join(' ').toLowerCase().includes(needle)) continue;
     if(!groups.has(event.date)) groups.set(event.date,[]);
-    groups.get(event.date).push(event);
+    groups.get(event.date).push([event,past]);
   }
   results.replaceChildren();
   let total=0;
   for(const [date, items] of groups) {
     results.append(element('h3',dateLabel.format(new Date(date+'T12:00:00Z'))));
     const cards=element('div','','cards');
-    cards.append(...items.map(card));results.append(cards);total+=items.length;
+    cards.append(...items.map(([event,past])=>card(event,past)));results.append(cards);total+=items.length;
   }
   count.textContent=total ? total+' event'+(total===1?'':'s')+' shown' : 'No matching events. Try all dates or another search.';
 }
