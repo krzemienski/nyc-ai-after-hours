@@ -252,14 +252,14 @@
     "date": "2026-12-09",
     "title": "RockWater Holiday Party",
     "attendance": {"registration":"approval","price":"paid","age":"unconfirmed"},
-    "time": "5–8 pm",
+    "time": "5:30–8 pm",
     "venue": "Midtown · address upon approval",
     "category": "Creators",
     "status": "Paid · host approval",
     "description": "A creator-economy and digital-agency industry mixer with an open bar and light bites. Check the current ticket tier.",
     "url": "https://luma.com/azl2n0hc",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   {
     "date": "2026-12-10",
@@ -324,19 +324,6 @@
     "description": "NYU’s Charlton McIlwain discusses race and who gets to build AI. Drinks and light bites at 7. Arrive before 7 for building entry.",
     "url": "https://luma.com/xnwkdjz5",
     "address": "166 Crosby St, New York, NY",
-    "checked": "2026-12-07"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "NYC AI Network Holiday Exchange",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
-    "time": "6:30–8:30 pm",
-    "venue": "Williamsburg, Brooklyn",
-    "category": "Social",
-    "status": "Free · RSVP",
-    "description": "Four local AI, startup and finance groups gather in one room. Buy your own drinks or food.",
-    "url": "https://www.meetup.com/ai-founders-innovators-nyc-technology-innovation/events/317309868/",
-    "address": "113 N 3rd St, Brooklyn, NY",
     "checked": "2026-12-07"
   },
   {
