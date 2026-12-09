@@ -421,20 +421,6 @@
   },
   {
     "date": "2026-12-14",
-    "title": "HeyGen Avatar Hour",
-    "attendance": {"registration":"sold-out","price":"unconfirmed","age":"unconfirmed"},
-    "time": "6–9 pm",
-    "venue": "Manhattan · Ninth Avenue",
-    "category": "Creative AI",
-    "status": "Sold out at last check",
-    "description": "Meet creators working with synthetic presenters and digital twins. Consult the host listing for changes in availability.",
-    "url": "https://luma.com/3u0bc7nq",
-    "address": "368 9th Ave, New York, NY",
-    "checked": "2026-12-07",
-    "source": "https://www.meetup.com/digital-nomadic-group-new-york-city/events/317691380/"
-  },
-  {
-    "date": "2026-12-14",
     "title": "AI Tinkerers × Sona Demo Day",
     "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
     "time": "6–9 pm",
