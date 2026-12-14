@@ -3,7 +3,11 @@
     "date": "2026-12-07",
     "time": "6–8 pm",
     "title": "Civic Tech’ish Holiday Happy Hour",
-    "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "venue": "Brooklyn · venue after approval",
     "category": "Social",
     "status": "Host approval",
@@ -16,7 +20,11 @@
     "date": "2026-12-07",
     "time": "6–8:45 pm",
     "title": "Deepline AI Lightning Talks",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Insight Partners · entry details after approval",
     "category": "AI engineering",
     "status": "Free · approval",
@@ -29,7 +37,11 @@
     "date": "2026-12-07",
     "time": "6:30–8:30 pm",
     "title": "When Our Agents Meet",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Lower Manhattan · venue after approval",
     "category": "AI engineering",
     "status": "Free · approval",
@@ -42,7 +54,11 @@
     "date": "2026-12-08",
     "time": "5–9 pm",
     "title": "Twilio Assemble NYC",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "74Wythe · Williamsburg",
     "category": "AI engineering",
     "status": "Free · register",
@@ -55,7 +71,11 @@
     "date": "2026-12-08",
     "time": "5:30–8 pm",
     "title": "Atlassian for Startups Demo Night",
-    "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "venue": "Atlassian · Union Square",
     "category": "AI engineering",
     "status": "Host approval",
@@ -68,7 +88,11 @@
     "date": "2026-12-08",
     "time": "6:30 pm",
     "title": "Pioneering Minds AI Year-End Party",
-    "attendance": {"registration":"approval","price":"paid","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
     "venue": "Murray Hill · address after approval",
     "category": "Social",
     "status": "$35 listed · approval",
@@ -81,7 +105,11 @@
     "date": "2026-12-10",
     "time": "7–9 pm",
     "title": "Agentic Design Happy Hour",
-    "attendance": {"registration":"waitlist","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "waitlist",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Radegast Hall · Williamsburg",
     "category": "Social",
     "status": "Free · full; waitlist",
@@ -94,7 +122,11 @@
     "date": "2026-12-08",
     "time": "7–9:30 pm",
     "title": "AI Agents & Security Tapas Night",
-    "attendance": {"registration":"waitlist","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "waitlist",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "The Ten Bells · Lower East Side",
     "category": "Social",
     "status": "Free · waitlist",
@@ -107,7 +139,11 @@
     "date": "2026-12-08",
     "time": "5:30–7:30 pm",
     "title": "Claude & Coffee",
-    "attendance": {"registration":"waitlist","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "waitlist",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Bean & Bean Chelsea",
     "category": "Social",
     "status": "Free · waitlist",
@@ -120,7 +156,11 @@
     "date": "2026-12-08",
     "time": "6:30–9:30 pm",
     "title": "Data and AI Beyond the Demo",
-    "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "venue": "Greywind · confirmation includes directions",
     "category": "Social",
     "status": "Executive dinner · approval",
@@ -132,7 +172,11 @@
   {
     "date": "2026-12-08",
     "title": "YouTube LiveCon",
-    "attendance": {"registration":"unconfirmed","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "unconfirmed",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "time": "Dec 8–9 · 9:30 am–4 pm",
     "venue": "Google · Ninth Avenue, Manhattan",
     "category": "Video engineering",
@@ -148,7 +192,11 @@
     "date": "2026-12-09",
     "time": "5:30 pm",
     "title": "Agents in Production Dinner",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Midtown · address after approval",
     "category": "Social",
     "status": "Free · approval",
@@ -161,7 +209,11 @@
     "date": "2026-12-09",
     "time": "5:30–9 pm",
     "title": "VAST × Tensormesh AI Infra Meetup",
-    "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "venue": "VAST Data · Garment District",
     "category": "AI engineering",
     "status": "Host approval",
@@ -174,7 +226,11 @@
     "date": "2026-12-09",
     "time": "5:30 pm",
     "title": "Coffeehouse by Ode with Anthropic",
-    "attendance": {"registration":"waitlist","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "waitlist",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "venue": "Glasshouse Chelsea",
     "category": "Social",
     "status": "Invite only · full; waitlist",
@@ -187,7 +243,11 @@
     "date": "2026-12-09",
     "time": "6–8:30 pm",
     "title": "NYC Data + AI Social",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Union Square · venue after approval",
     "category": "Social",
     "status": "Free entry · approval",
@@ -200,7 +260,11 @@
     "date": "2026-12-09",
     "time": "6–8:30 pm",
     "title": "Vapi × LangChain After Hours",
-    "attendance": {"registration":"waitlist","price":"unconfirmed","age":"21-plus"},
+    "attendance": {
+      "registration": "waitlist",
+      "price": "unconfirmed",
+      "age": "21-plus"
+    },
     "venue": "Nittis · Hell’s Kitchen",
     "category": "Social",
     "status": "21+ · waitlist",
@@ -213,7 +277,11 @@
     "date": "2026-12-09",
     "time": "6:30–8:30 pm",
     "title": "After the Demo",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Bronx Brewery & Hudson Yards Kitchen",
     "category": "Social",
     "status": "Free · approval",
@@ -226,7 +294,11 @@
     "date": "2026-12-09",
     "time": "6:30–9:30 pm",
     "title": "Design Engineering Night",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Lower Manhattan · address after approval",
     "category": "AI engineering",
     "status": "Free · approval",
@@ -238,7 +310,11 @@
   {
     "date": "2026-12-09",
     "title": "Creator Holiday Mixer",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "time": "6:30–9:30 pm",
     "venue": "New York · address upon approval",
     "category": "Creators",
@@ -251,7 +327,11 @@
   {
     "date": "2026-12-09",
     "title": "RockWater Holiday Party",
-    "attendance": {"registration":"approval","price":"paid","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
     "time": "5:30–8 pm",
     "venue": "Midtown · address upon approval",
     "category": "Creators",
@@ -265,7 +345,11 @@
     "date": "2026-12-10",
     "time": "5:30–8:30 pm",
     "title": "Pizza & Prompts",
-    "attendance": {"registration":"waitlist","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "waitlist",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Fabrik NYC · Tribeca",
     "category": "Social",
     "status": "Free · full; waitlist",
@@ -278,7 +362,11 @@
     "date": "2026-12-10",
     "time": "5:30–8:30 pm",
     "title": "Daytona AI Builders",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Manhattan · address after approval",
     "category": "AI engineering",
     "status": "Free · approval",
@@ -291,7 +379,11 @@
     "date": "2026-12-10",
     "time": "6–9 pm",
     "title": "The Voice AI Stack",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "New York · address after approval",
     "category": "AI engineering",
     "status": "Free · approval",
@@ -304,7 +396,11 @@
     "date": "2026-12-10",
     "time": "5:30–7:30 pm",
     "title": "Finance & Founders Social",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "TEO Nomad",
     "category": "Social",
     "status": "Free · register",
@@ -317,7 +413,11 @@
     "date": "2026-12-10",
     "time": "5:30–8 pm",
     "title": "dev/ai/nyc at Automattic",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Automattic · NoHo",
     "category": "AI engineering",
     "status": "Free · register",
@@ -329,7 +429,11 @@
   {
     "date": "2026-12-10",
     "title": "Voice AI Day New York",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "time": "6:30–9:30 pm",
     "venue": "NYC · venue on acceptance",
     "category": "AI engineering",
@@ -344,7 +448,11 @@
     "date": "2026-12-11",
     "time": "9–10 am",
     "title": "TechWalk NYC",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Central Park · meeting point with RSVP",
     "category": "Social",
     "status": "Free · register",
@@ -357,7 +465,11 @@
     "date": "2026-12-11",
     "time": "10 am–noon",
     "title": "The AI Briefing",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Civic Hall · Union Square",
     "category": "AI engineering",
     "status": "Free · register",
@@ -370,7 +482,11 @@
     "date": "2026-12-12",
     "time": "9:30 am",
     "title": "Build a GTM Automation",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "Corgi Cafe · Rose Hill",
     "category": "AI engineering",
     "status": "Free · approval",
@@ -382,7 +498,11 @@
   {
     "date": "2026-12-12",
     "title": "NYC Content Creators Exchange",
-    "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "time": "3–6 pm · happy hour follows",
     "venue": "Brookfield Place · Battery Park City",
     "category": "Creators",
@@ -397,7 +517,11 @@
     "date": "2026-12-13",
     "time": "9 am–6 pm",
     "title": "Fifth Avenue Agentic Commerce Hack",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "venue": "New York · address after approval",
     "category": "AI engineering",
     "status": "Free · approval",
@@ -409,115 +533,153 @@
   {
     "date": "2026-12-14",
     "title": "SVG AI Innovation Lab Workshop",
-    "attendance": {"registration":"unconfirmed","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "unconfirmed",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
     "time": "10 am–5:30 pm",
-    "venue": "New York Hilton Midtown",
+    "venue": "New York Hilton Midtown · Nassau Suite, 2nd floor",
     "category": "Video engineering",
-    "status": "Industry credentials required",
+    "status": "Advance registration closed · on-site pricing depends on credentials",
     "description": "Production teams discuss video search and agentic workflows in sports broadcasting. Networking breaks at 12:30 and 3. Check SVG membership or sponsor eligibility.",
     "url": "https://events.sportsvideo.org/2026-svg-summit/ai-innovation-lab-workshop/",
     "address": "1335 Avenue of the Americas, New York, NY",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14",
+    "source": "https://events.sportsvideo.org/2026-svg-summit/register/"
   },
   {
     "date": "2026-12-14",
     "title": "AI Tinkerers × Sona Demo Day",
-    "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "time": "6–9 pm",
-    "venue": "NYC · arrival details with confirmation",
+    "venue": "Veris AI · address with host confirmation",
     "category": "AI engineering",
     "status": "Approval required",
     "description": "Production agent demos for restaurants and retail, pizza at the start and drinks with presenters around 8:30.",
     "url": "https://nyc.aitinkerers.org/p/ai-agents-in-production-demo-day-ft-sona-spotlight-restaurant-and-retail-ai",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
   },
   {
     "date": "2026-12-15",
     "title": "SVG Digital Engagement Forum",
-    "attendance": {"registration":"unconfirmed","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "unconfirmed",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "time": "8 am–3:45 pm",
     "venue": "New York Hilton Midtown",
     "category": "Video engineering",
-    "status": "Industry registration",
+    "status": "Check eligibility with SVG · Summit advance registration closed",
     "description": "Meet sports-media teams over the 8 am networking breakfast. Sessions cover streaming distribution, audience engagement and AI.",
     "url": "https://events.sportsvideo.org/2026-svg-digital-engagement-forum/",
     "address": "1335 Avenue of the Americas, New York, NY",
-    "checked": "2026-12-07",
-    "source": "https://events.sportsvideo.org/2026-svg-digital-engagement-forum/agenda/"
+    "checked": "2026-12-14",
+    "source": "https://events.sportsvideo.org/2026-svg-summit/register/"
   },
   {
     "date": "2026-12-15",
     "title": "Film Fatales × Moonshot Winter Party",
-    "attendance": {"registration":"open","price":"mixed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "mixed",
+      "age": "unconfirmed"
+    },
     "time": "7–10 pm",
     "venue": "The Chelsea Bell · Chelsea",
     "category": "Film & media",
     "status": "$15 nonmembers · members free",
-    "description": "A film-industry mixer with a cash bar. Each person needs an advance RSVP. This is a filmmaker social with no AI-specific program listed.",
+    "description": "Filmmaker mixer with a cash bar and an 8:30 pm toast. Each guest needs an advance RSVP.",
     "url": "https://www.eventbrite.com/e/nyc-end-of-year-party-tickets-2005095176649",
     "address": "316 8th Ave, New York, NY",
-    "checked": "2026-12-07",
-    "source": "https://www.filmfatales.org/event/nyc-winter-party/"
+    "checked": "2026-12-14",
+    "source": "https://filmfatales.org/event/nyc-winter-party/"
   },
   {
     "date": "2026-12-15",
     "title": "How Dangerous Is AI, Really?",
-    "attendance": {"registration":"open","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "21-plus"
+    },
     "time": "7–8:15 pm",
     "venue": "Pete’s Candy Store · Brooklyn",
     "category": "Social",
-    "status": "RSVP with host",
-    "description": "A public conversation in a music bar. Stay afterwards for drinks and music.",
+    "status": "Free · 21+ · RSVP",
+    "description": "Emily Forlini leads a discussion about AI. Stay for drinks and music after the conversation.",
     "url": "https://partiful.com/e/ii5PzIKClFNbR6IZrGlV",
     "address": "Pete's Candy Store, Brooklyn, NY",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14",
+    "source": "https://www.petescandystore.com/calendar"
   },
   {
     "date": "2026-12-16",
     "title": "Queens Tech Night",
-    "attendance": {"registration":"open","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "time": "6–9 pm",
     "venue": "Culture Lab LIC · Queens",
     "category": "Social",
-    "status": "Register with host",
+    "status": "Free · almost full",
     "description": "Meet tech and creative practitioners in Long Island City. This general tech night includes creators across disciplines.",
     "url": "https://www.eventbrite.com/e/queens-tech-night-2026-tickets-2003770431300",
     "address": "5-25 46th Ave, Queens, NY",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "source": "https://services.queensny.org/event/queens-tech-night-2026/"
   },
   {
     "date": "2026-12-17",
     "title": "We Are Human Festival",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
-    "time": "6:30 pm",
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "time": "6:30–8:30 pm",
     "venue": "Lycée Français · Upper East Side",
     "category": "Creative AI",
     "status": "Free · register",
     "description": "Screenings of AI-created films followed by discussion in English. A chance to hear how filmmakers approach authorship.",
     "url": "https://www.eventbrite.com/e/we-are-human-festival-tickets-1999046236105",
     "address": "505 E 75th St, New York, NY",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "source": "https://culturalcenter.lfny.org/event/we-are-human-festival/"
   },
   {
     "date": "2026-12-17",
     "title": "Data Salon: Agents and Stakeholders",
-    "attendance": {"registration":"open","price":"unconfirmed","age":"unconfirmed"},
-    "time": "6:30 pm",
+    "attendance": {
+      "registration": "open",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
+    "time": "6:30–9 pm",
     "venue": "Fractal Tech · Williamsburg",
     "category": "AI engineering",
     "status": "Registration open",
     "description": "Newtown Analytics brings data practitioners together in Brooklyn for a small-format discussion about agents and stakeholders.",
     "url": "https://luma.com/w1r41e2v",
     "address": "111 Conselyea St Floor 2, Brooklyn, NY",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
   },
   {
     "date": "2027-01-11",
     "title": "NYC B2B AI Mixer",
-    "attendance": {"registration":"approval","price":"free","age":"21-plus"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "21-plus"
+    },
     "time": "7–8:30 pm",
     "venue": "NYC · address on acceptance",
     "category": "Social",
@@ -525,12 +687,16 @@
     "description": "Drinks and founder–investor networking for the B2B AI community.",
     "url": "https://luma.com/tmnqykb5",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
   },
   {
     "date": "2027-01-13",
     "title": "AI Socratic January",
-    "attendance": {"registration":"approval","price":"paid","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
     "time": "6:30 pm · bar around 9 pm",
     "venue": "Manhattan · address upon approval",
     "category": "AI engineering",
@@ -538,12 +704,16 @@
     "description": "Small-group discussion of AI research and coding agents. The group plans to continue at a nearby bar.",
     "url": "https://luma.com/ai-jan",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
   },
   {
     "date": "2027-01-14",
     "title": "Daytona AI Builders NYC",
-    "attendance": {"registration":"approval","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "time": "5:30–8:30 pm",
     "venue": "NYC · address upon approval",
     "category": "AI engineering",
@@ -551,12 +721,16 @@
     "description": "The January engineering meetup includes technical talks and networking from 6:50.",
     "url": "https://luma.com/ai-builders-nyc-jan",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
   },
   {
     "date": "2027-01-26",
     "title": "AI Founders Supper Club",
-    "attendance": {"registration":"approval","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "approval",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "time": "6 pm",
     "venue": "NYC · address upon approval",
     "category": "Social",
@@ -564,39 +738,51 @@
     "description": "Dinner for a small group of early-stage AI founders. Apply individually for the curated guest list.",
     "url": "https://luma.com/5otn154p",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
   },
   {
     "date": "2027-02-05",
     "title": "AI Governance TechWalk",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "time": "9 am",
-    "venue": "Central Park · meeting point with RSVP",
+    "venue": "Le Pain Quotidien to Central Park · confirm branch with host",
     "category": "Social",
     "status": "Free · register",
     "description": "A morning walking meetup for people working on AI governance. Use the exact meeting point in your confirmation.",
     "url": "https://luma.com/hwo09ioq",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
   },
   {
     "date": "2026-12-15",
     "title": "Build Your First AI Agent",
-    "attendance": {"registration":"open","price":"free","age":"unconfirmed"},
+    "attendance": {
+      "registration": "unconfirmed",
+      "price": "free",
+      "age": "unconfirmed"
+    },
     "time": "6:30–8:30 pm",
     "venue": "IE New York Center · Floor II",
     "category": "Agent workflows",
-    "status": "Free · reserve a spot; limited availability",
+    "status": "Free · confirm remaining seats with host",
     "description": "IE University's beginner-friendly workshop builds an agent that connects tools and automates workflows, with time to meet fellow builders. Bring a device; Claude Pro is optional for building along.",
     "url": "https://www.eventbrite.com/e/build-your-first-ai-agent-tickets-2004279732634",
     "address": "1 Rockefeller Plaza, 2nd Floor, New York, NY 10020",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "source": "https://www.eventbrite.com/e/build-your-first-ai-agent-tickets-2004279732634"
   },
   {
     "date": "2027-01-13",
     "title": "The Debug Table: Build Night + Claude MCP Demo",
-    "attendance": {"registration":"waitlist","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "waitlist",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "time": "6–8:30 pm",
     "venue": "Whole Foods Market · upstairs seating, The Debug Table sign",
     "category": "MCP & skills",
@@ -610,21 +796,29 @@
   {
     "date": "2027-01-28",
     "title": "NYC Creatives Mixer: Fashion, Film, Music, Creators & Founders",
-    "attendance": {"registration":"open","price":"paid","age":"21-plus"},
+    "attendance": {
+      "registration": "open",
+      "price": "unconfirmed",
+      "age": "21-plus"
+    },
     "time": "7–10 pm",
     "venue": "Pod Times Square · 21+",
     "category": "Creators",
-    "status": "$17.62 listed · ticket link available; check current tier",
+    "status": "21+ · RSVP required · check member spots and current ticket tier",
     "description": "A drop-in mixer across film, music, fashion and creator communities. This is a general creative networking night, not an AI-specific program.",
     "url": "https://www.eventbrite.com/e/nyc-creatives-mixer-fashion-film-music-creators-founders-tickets-2005159273364",
     "address": "400 W 42nd St, New York, NY 10036",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "source": "https://www.eventbrite.com/e/nyc-creatives-mixer-fashion-film-music-creators-founders-tickets-2005159273364"
   },
   {
     "date": "2027-02-02",
     "title": "Trustworthy Agents for 2027 — DAPLab Showcase",
-    "attendance": {"registration":"invite-only","price":"unconfirmed","age":"unconfirmed"},
+    "attendance": {
+      "registration": "invite-only",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
     "time": "9 am–4:30 pm",
     "venue": "Amazon offices · Times Square; invitation and photo ID required",
     "category": "AI engineering",
@@ -632,14 +826,18 @@
     "description": "Columbia's DAPLab brings industry and academic practitioners together for talks, a panel, posters and demos on agent evaluation, security, data quality and human oversight. Registration requires an invitation code; no public admission is promised.",
     "url": "https://www.eventbrite.com/e/daplab-showcase-ai-agents-for-work-tickets-2004285295272",
     "address": "",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "source": "https://daplab.cs.columbia.edu/workshop/2027-02"
   },
   {
     "date": "2027-02-06",
     "end": "2027-02-07",
     "title": "AmeriHac 2027",
-    "attendance": {"registration":"unconfirmed","price":"unconfirmed","age":"all-ages"},
+    "attendance": {
+      "registration": "unconfirmed",
+      "price": "unconfirmed",
+      "age": "all-ages"
+    },
     "time": "Feb 6–7 · doors 9 am; sign in by 10 am; leave by 5 pm daily",
     "venue": "Jane Street · downtown Manhattan; exact venue to be announced",
     "category": "Developer communities",
@@ -647,20 +845,178 @@
     "description": "The Haskell Foundation's two-day hackathon welcomes shared projects and collaboration with Haskell developers. Lunch is provided, but the organizer has not confirmed a ticket price or exact venue on the registration page.",
     "url": "https://www.eventbrite.com/e/amerihac-2027-tickets-2003438356054",
     "address": "",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "source": "https://haskell.foundation/events/2027-amerihac.html"
   },
   {
     "date": "2027-02-17",
     "title": "AI Socratic February",
-    "attendance": {"registration":"approval","price":"paid","age":"unconfirmed"},
-    "time": "Evening · consult host for timing",
+    "attendance": {
+      "registration": "approval",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
+    "time": "6:30–9 pm · nearby bar afterwards",
     "venue": "NYC · address upon approval",
     "category": "AI engineering",
     "status": "$20 standard · approval",
     "description": "A small-room conversation about models, agents and research with the AI Socratic community.",
     "url": "https://luma.com/ai-feb",
     "address": "",
-    "checked": "2026-12-07"
+    "checked": "2026-12-14"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "SVGW Meetup at the Summit",
+    "time": "9:30–10 am",
+    "category": "Video engineering",
+    "venue": "Hilton Midtown · Rendezvous, 3rd floor",
+    "address": "1335 Avenue of the Americas, New York, NY",
+    "status": "Summit credentials · advance registration closed",
+    "attendance": {
+      "registration": "unconfirmed",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
+    "url": "https://events.sportsvideo.org/2026-svg-summit/svgw-meet-up-the-summit/",
+    "description": "Coffee with women working in sports video production and distribution before the workshop sessions.",
+    "checked": "2026-12-14",
+    "source": "https://events.sportsvideo.org/2026-svg-summit/register/"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Field Notes: Corraling Your Agents",
+    "time": "6–8:30 pm",
+    "category": "Agent workflows",
+    "venue": "NYC · address after confirmation",
+    "address": "",
+    "status": "Free · approval required",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "url": "https://luma.com/k5tiui2g",
+    "description": "Ambrook, Niteshift and Datadog engineers share approaches to checking agents’ work. Doors open at 6, with conversation and refreshments after the talks at 7.",
+    "checked": "2026-12-14"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Signal & Noise: Gallery Night for AI Researchers",
+    "time": "6 pm",
+    "category": "Social",
+    "venue": "Downtown Manhattan · address after confirmation",
+    "address": "",
+    "status": "Full · waitlist",
+    "attendance": {
+      "registration": "waitlist",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
+    "url": "https://luma.com/ai-u3on",
+    "description": "AI Circle and EPAM host drinks, music and conversations in a private gallery. The organizer lists two different closing times.",
+    "checked": "2026-12-14"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Ditch the Deck: AI Show Not Tell",
+    "time": "5:30–7:30 pm",
+    "category": "AI engineering",
+    "venue": "Gunderson Dettmer · Manhattan",
+    "address": "1250 Broadway, New York, NY",
+    "status": "Full · waitlist",
+    "attendance": {
+      "registration": "waitlist",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
+    "url": "https://luma.com/rjy203mw",
+    "description": "Meet founders over live AI demos and a mixer. Presenters are selected separately.",
+    "checked": "2026-12-14"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Agents After Hours: Healthtech Holiday Happy Hour",
+    "time": "6–9 pm",
+    "category": "Social",
+    "venue": "Vin Sur Vingt · NoMad",
+    "address": "1140 Broadway, New York, NY",
+    "status": "Free · approval required",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "url": "https://luma.com/eic6lif8",
+    "description": "SuperDial hosts an evening for people building and deploying agents in healthcare.",
+    "checked": "2026-12-14"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Anyscale RL Meetup NYC",
+    "time": "5:30–8 pm",
+    "category": "AI engineering",
+    "venue": "NYC · address after confirmation",
+    "address": "",
+    "status": "Full · free waitlist",
+    "attendance": {
+      "registration": "waitlist",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "url": "https://luma.com/anyscale-zykf",
+    "description": "Datadog and Coinbase discuss reinforcement learning in production. Doors open with food at 5:30 and happy hour begins at 7.",
+    "checked": "2026-12-14"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "AI Socratic: AI 2027 Predictions",
+    "time": "6:30–9 pm",
+    "category": "AI engineering",
+    "venue": "NYC · address after confirmation",
+    "address": "",
+    "status": "Ticketed · approval required",
+    "attendance": {
+      "registration": "approval",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
+    "url": "https://luma.com/ai-december",
+    "description": "Small-group dialogue and presentations on where AI goes next. The host invites guests to a nearby bar at 9.",
+    "checked": "2026-12-14"
+  },
+  {
+    "date": "2027-01-12",
+    "title": "Camp AI: Personal Agents at NRF",
+    "time": "5:30–8:30 pm",
+    "category": "Agent workflows",
+    "venue": "Okta · Flatiron",
+    "address": "920 Broadway, New York, NY",
+    "status": "Free · individual approval and photo ID",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "url": "https://luma.com/CampAINRF",
+    "description": "Live personal-agent demos, food and drinks, with networking from 7:15.",
+    "checked": "2026-12-14"
+  },
+  {
+    "date": "2027-02-24",
+    "title": "AI Founders Supper Club",
+    "time": "6–9 pm",
+    "category": "Social",
+    "venue": "NYC · address after confirmation",
+    "address": "",
+    "status": "Application required",
+    "attendance": {
+      "registration": "approval",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
+    "url": "https://luma.com/wcaq6km5",
+    "description": "The AI Furnace convenes 15–20 early-stage founders for a three-course dinner.",
+    "checked": "2026-12-14"
   }
 ]
