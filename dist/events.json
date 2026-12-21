@@ -687,7 +687,7 @@
     "description": "Drinks and founder–investor networking for the B2B AI community.",
     "url": "https://luma.com/tmnqykb5",
     "address": "",
-    "checked": "2026-12-14"
+    "checked": "2026-12-21"
   },
   {
     "date": "2027-01-13",
@@ -697,14 +697,14 @@
       "price": "paid",
       "age": "unconfirmed"
     },
-    "time": "6:30 pm · bar around 9 pm",
-    "venue": "Manhattan · address upon approval",
+    "time": "6–9 pm · welcome at 6:30 · nearby bar at 9",
+    "venue": "NYC · address upon approval",
     "category": "AI engineering",
     "status": "$20 standard · approval",
     "description": "Small-group discussion of AI research and coding agents. The group plans to continue at a nearby bar.",
     "url": "https://luma.com/ai-jan",
     "address": "",
-    "checked": "2026-12-14"
+    "checked": "2026-12-21"
   },
   {
     "date": "2027-01-14",
@@ -714,31 +714,31 @@
       "price": "free",
       "age": "unconfirmed"
     },
-    "time": "5:30–8:30 pm",
+    "time": "5:30 pm · listing ends at 8 pm",
     "venue": "NYC · address upon approval",
     "category": "AI engineering",
     "status": "Free · approval",
-    "description": "The January engineering meetup includes technical talks and networking from 6:50.",
+    "description": "Technical talks lead into networking at 6:50. The written agenda runs networking until 8:30, half an hour past the listing’s end time. Confirm with the host if arriving late.",
     "url": "https://luma.com/ai-builders-nyc-jan",
     "address": "",
-    "checked": "2026-12-14"
+    "checked": "2026-12-21"
   },
   {
     "date": "2027-01-26",
     "title": "AI Founders Supper Club",
     "attendance": {
       "registration": "approval",
-      "price": "unconfirmed",
+      "price": "free",
       "age": "unconfirmed"
     },
-    "time": "6 pm",
+    "time": "6–9 pm",
     "venue": "NYC · address upon approval",
     "category": "Social",
-    "status": "Apply to attend",
+    "status": "Free · apply for host approval",
     "description": "Dinner for a small group of early-stage AI founders. Apply individually for the curated guest list.",
     "url": "https://luma.com/5otn154p",
     "address": "",
-    "checked": "2026-12-14"
+    "checked": "2026-12-21"
   },
   {
     "date": "2027-02-05",
@@ -748,14 +748,14 @@
       "price": "free",
       "age": "unconfirmed"
     },
-    "time": "9 am",
+    "time": "9–10 am",
     "venue": "Le Pain Quotidien to Central Park · confirm branch with host",
     "category": "Social",
     "status": "Free · register",
     "description": "A morning walking meetup for people working on AI governance. Use the exact meeting point in your confirmation.",
     "url": "https://luma.com/hwo09ioq",
     "address": "",
-    "checked": "2026-12-14"
+    "checked": "2026-12-21"
   },
   {
     "date": "2026-12-15",
@@ -780,17 +780,17 @@
     "title": "The Debug Table: Build Night + Claude MCP Demo",
     "attendance": {
       "registration": "waitlist",
-      "price": "unconfirmed",
+      "price": "free",
       "age": "unconfirmed"
     },
     "time": "6–8:30 pm",
     "venue": "Whole Foods Market · upstairs seating, The Debug Table sign",
     "category": "MCP & skills",
-    "status": "Price unlisted · full; waitlist available",
+    "status": "Free · full · join the waitlist",
     "description": "A small developer work session with a recorded Slidev MCP demo showing Claude editing a deck. Bring a project, exchange ideas and help other builders get unstuck. Wait for a confirmed place before attending.",
     "url": "https://luma.com/1v66yhh0",
     "address": "63 Madison Ave, New York, NY 10016",
-    "checked": "2026-12-07",
+    "checked": "2026-12-21",
     "source": "https://luma.com/1v66yhh0"
   },
   {
@@ -798,17 +798,17 @@
     "title": "NYC Creatives Mixer: Fashion, Film, Music, Creators & Founders",
     "attendance": {
       "registration": "open",
-      "price": "unconfirmed",
+      "price": "paid",
       "age": "21-plus"
     },
     "time": "7–10 pm",
-    "venue": "Pod Times Square · 21+",
+    "venue": "Bar 42 at Pod Times Square",
     "category": "Creators",
-    "status": "21+ · RSVP required · check member spots and current ticket tier",
-    "description": "A drop-in mixer across film, music, fashion and creator communities. This is a general creative networking night, not an AI-specific program.",
+    "status": "$17.62 listed · 21+ with photo ID · tickets on sale",
+    "description": "Meet people working in film, fashion, music and digital media over a cash bar. Several listings from the same promoter cover this single mixer.",
     "url": "https://www.eventbrite.com/e/nyc-creatives-mixer-fashion-film-music-creators-founders-tickets-2005159273364",
     "address": "400 W 42nd St, New York, NY 10036",
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "https://www.eventbrite.com/e/nyc-creatives-mixer-fashion-film-music-creators-founders-tickets-2005159273364"
   },
   {
@@ -816,17 +816,17 @@
     "title": "Trustworthy Agents for 2027 — DAPLab Showcase",
     "attendance": {
       "registration": "invite-only",
-      "price": "unconfirmed",
+      "price": "free",
       "age": "unconfirmed"
     },
     "time": "9 am–4:30 pm",
     "venue": "Amazon offices · Times Square; invitation and photo ID required",
     "category": "AI engineering",
-    "status": "Price unlisted · invitation only; availability unconfirmed",
-    "description": "Columbia's DAPLab brings industry and academic practitioners together for talks, a panel, posters and demos on agent evaluation, security, data quality and human oversight. Registration requires an invitation code; no public admission is promised.",
+    "status": "Free · invitation code and matching government ID required",
+    "description": "Meet Columbia researchers and industry practitioners over lunch, posters and demos on trustworthy agents. Refreshments follow the closing remarks at 4:30.",
     "url": "https://www.eventbrite.com/e/daplab-showcase-ai-agents-for-work-tickets-2004285295272",
     "address": "",
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "https://daplab.cs.columbia.edu/workshop/2027-02"
   },
   {
@@ -834,18 +834,18 @@
     "end": "2027-02-07",
     "title": "AmeriHac 2027",
     "attendance": {
-      "registration": "unconfirmed",
+      "registration": "open",
       "price": "unconfirmed",
       "age": "all-ages"
     },
     "time": "Feb 6–7 · doors 9 am; sign in by 10 am; leave by 5 pm daily",
     "venue": "Jane Street · downtown Manhattan; exact venue to be announced",
     "category": "Developer communities",
-    "status": "Price unlisted · availability unconfirmed; check ticket listing",
-    "description": "The Haskell Foundation's two-day hackathon welcomes shared projects and collaboration with Haskell developers. Lunch is provided, but the organizer has not confirmed a ticket price or exact venue on the registration page.",
+    "status": "Registration open · donation option · check ticket price",
+    "description": "Work on shared Haskell projects with other developers over two days. Lunch is provided. The organizer shares arrival details with attendees and offers a community Discord.",
     "url": "https://www.eventbrite.com/e/amerihac-2027-tickets-2003438356054",
     "address": "",
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "source": "https://haskell.foundation/events/2027-amerihac.html"
   },
   {
@@ -856,14 +856,14 @@
       "price": "paid",
       "age": "unconfirmed"
     },
-    "time": "6:30–9 pm · nearby bar afterwards",
+    "time": "6–9 pm · welcome at 6:30 · nearby bar at 9",
     "venue": "NYC · address upon approval",
     "category": "AI engineering",
     "status": "$20 standard · approval",
     "description": "A small-room conversation about models, agents and research with the AI Socratic community.",
     "url": "https://luma.com/ai-feb",
     "address": "",
-    "checked": "2026-12-14"
+    "checked": "2026-12-21"
   },
   {
     "date": "2026-12-14",
@@ -1000,7 +1000,7 @@
     },
     "url": "https://luma.com/CampAINRF",
     "description": "Live personal-agent demos, food and drinks, with networking from 7:15.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-21"
   },
   {
     "date": "2027-02-24",
@@ -1009,14 +1009,303 @@
     "category": "Social",
     "venue": "NYC · address after confirmation",
     "address": "",
-    "status": "Application required",
+    "status": "Free · apply for host approval",
     "attendance": {
       "registration": "approval",
-      "price": "unconfirmed",
+      "price": "free",
       "age": "unconfirmed"
     },
     "url": "https://luma.com/wcaq6km5",
     "description": "The AI Furnace convenes 15–20 early-stage founders for a three-course dinner.",
-    "checked": "2026-12-14"
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Holiday Drinks with AI Leaders",
+    "time": "6:30–9:30 pm",
+    "category": "Social",
+    "venue": "West Village · address upon approval",
+    "address": "",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Free RSVP · host approval · first drink included",
+    "description": "Meet engineers and technical leaders building with AI over drinks hosted by Saturn Cloud. The host shares the venue with approved guests.",
+    "url": "https://luma.com/a9hzbacq",
+    "source": "https://luma.com/a9hzbacq",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Founders Holiday Mixer with The AI Collective",
+    "time": "6–8:30 pm",
+    "category": "Social",
+    "venue": "NYC · address upon approval",
+    "address": "",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Free · request to join",
+    "description": "The AI Collective, Micro and Syndicat bring founders, investors and operators together for drinks and conversation. The entire evening is set aside for meeting people.",
+    "url": "https://luma.com/aic-ny-12-22",
+    "source": "https://luma.com/aic-ny-12-22",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "AI Native Founders’ Holiday Party",
+    "time": "7–9 pm",
+    "category": "Social",
+    "venue": "The Winslow",
+    "address": "243 E 14th St, New York, NY 10003",
+    "attendance": {
+      "registration": "waitlist",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Free · full · join the waitlist",
+    "description": "A holiday drink with founders building AI-native companies. The host will notify waitlisted guests if places open.",
+    "url": "https://luma.com/xf8gzed0",
+    "source": "https://luma.com/xf8gzed0",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Christmas AI Demo Night",
+    "time": "6–8:30 pm",
+    "category": "AI engineering",
+    "venue": "NYC · venue shared after RSVP",
+    "address": "",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Free · request to join",
+    "description": "Wave AI and Bond AI host live product demos at 6:30, with time to try the tools and give feedback. The final 40 minutes, starting at 7:50, are for networking.",
+    "url": "https://luma.com/9xpwpruz",
+    "source": "https://luma.com/9xpwpruz",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Bushwick Film Collective at Alphaville",
+    "time": "6 pm doors · 7 pm screenings",
+    "category": "Film & media",
+    "venue": "Alphaville",
+    "address": "140 Wilson Ave, Brooklyn, NY",
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "21-plus"
+    },
+    "status": "Free · 21+ · RSVP by 5:59 pm on December 23",
+    "description": "Screen short films, hear local filmmakers pitch projects they are fundraising for, and meet other Brooklyn creatives at the venue.",
+    "url": "https://partiful.com/e/zm73b1QxeZAp24DGC9CA",
+    "source": "https://donyc.com/events/2026/12/23/fushwick-bilm-follective-hosted-by-brainzap-tickets",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Kwanzaa Film Festival International Unity Awards & Reception",
+    "time": "5:30–9:30 pm",
+    "category": "Film & media",
+    "venue": "Schomburg Center for Research in Black Culture",
+    "address": "515 Malcolm X Blvd, New York, NY 10037",
+    "attendance": {
+      "registration": "open",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
+    "status": "Tickets available · $60 suggested donation",
+    "description": "Meet independent filmmakers at the opening reception in Harlem. The awards and film program start at 6:30.",
+    "url": "https://www.eventbrite.com/e/kwanzaa-film-festival-international-unity-awards-ceremony-reception-tickets-2006026395951",
+    "source": "https://www.eventbrite.com/e/kwanzaa-film-festival-international-unity-awards-ceremony-reception-tickets-2006026395951",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-01-03",
+    "title": "Context Engineering Guild of New York City",
+    "time": "2–5 pm",
+    "category": "Agent workflows",
+    "venue": "Brooklyn · address upon approval",
+    "address": "",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Free · request to join",
+    "description": "Bring a laptop to compare LLM-assisted coding practices with other working engineers. A two-hour session leads into an informal group discussion.",
+    "url": "https://luma.com/h3llg1jp",
+    "source": "https://luma.com/h3llg1jp",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-01-09",
+    "title": "So You Need an Editor? CCExNYC × NYC Edits Mixer",
+    "time": "3–6 pm",
+    "category": "Creators",
+    "venue": "Brookfield Place",
+    "address": "230 Vesey St, New York, NY 10281",
+    "attendance": {
+      "registration": "open",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
+    "status": "RSVP open · price unlisted",
+    "description": "Livestreamers, YouTubers and editors swap workflows and look for collaborators. Bring a recent post or an editing reel. The meetup wraps at 6.",
+    "url": "https://www.meetup.com/content-creators-exchange-of-new-york/events/317896445/",
+    "source": "https://www.meetup.com/content-creators-exchange-of-new-york/events/317896445/",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-01-10",
+    "title": "AI Agents Behind the Counter · Spree Commerce",
+    "time": "6–8 pm · daytime coffee 11 am–5 pm",
+    "category": "Agent workflows",
+    "venue": "The Brazen Tavern · upstairs",
+    "address": "356 W 44th St, New York, NY 10036",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Free · request to join",
+    "description": "Drop by for daytime coffee or come at 6 for a retail agent demo. Spree hosts food, drinks and networking from 6:45 to 8 after the talk.",
+    "url": "https://luma.com/2hviuppt",
+    "source": "https://spreecommerce.org/events/nrf-2027-nyc-ai-agents-meetup/",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-01-13",
+    "title": "AI Tinkerers × Plastic Labs · Coding-Agent Wrapped",
+    "time": "6–9 pm",
+    "category": "Agent workflows",
+    "venue": "New York City · venue to be announced",
+    "address": "",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Free · apply for a seat",
+    "description": "Build alongside Plastic Labs engineers using Honcho and coding-agent histories. A sample workspace is available. Participants show what they built at the end of the evening.",
+    "url": "https://nyc.aitinkerers.org/p/build-night-ft-plastic-labs-build-your-2026-coding-agent-wrapped-with-honcho",
+    "source": "https://nyc.aitinkerers.org/p/build-night-ft-plastic-labs-build-your-2026-coding-agent-wrapped-with-honcho",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-01-26",
+    "title": "Dinner & Drinks with AI Leaders & Senior Engineers",
+    "time": "6:30–9:30 pm",
+    "category": "Social",
+    "venue": "NYC · address upon approval",
+    "address": "",
+    "attendance": {
+      "registration": "approval",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Complimentary · host approval",
+    "description": "Saturn Cloud and MaiaEdge host dinner for engineers running AI inference in production. Compare notes on latency, GPU capacity and private connectivity with other operators.",
+    "url": "https://luma.com/ps5rktyn",
+    "source": "https://luma.com/ps5rktyn",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-02-04",
+    "title": "Animation Speak/Easy",
+    "time": "7–9 pm",
+    "category": "Film & media",
+    "venue": "Tinker Auditorium at L’Alliance New York · confirm entrance with host",
+    "address": "",
+    "attendance": {
+      "registration": "open",
+      "price": "free",
+      "age": "unconfirmed"
+    },
+    "status": "Free reservation · seating first come · under 17 with a parent",
+    "description": "Meet animation filmmakers over drinks and snacks at 7, then join the discussion at 7:30. The organizer and ticketing pages list different entrances.",
+    "url": "https://www.tickettailor.com/events/lalliancenewyork/2571921",
+    "source": "https://lallianceny.org/event/animation-speak-easy-2027/",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-02-05",
+    "title": "MediaMKRS Summit",
+    "time": "11 am–5 pm",
+    "category": "Film & media",
+    "venue": "FIT Conference Center",
+    "address": "218 W 28th St, New York, NY",
+    "attendance": {
+      "registration": "unconfirmed",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
+    "status": "Early bird through Jan 12 · $100 general or $25 eligible students and alumni · check inventory",
+    "description": "Reel Works convenes film and television employers, educators and emerging professionals. Meet peers between panels on virtual production, technology and New York-area jobs.",
+    "url": "https://support.reelworks.org/event/2027-mediamkrs-summit/e874517",
+    "source": "https://www.mediamkrs.org/summit",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-03-02",
+    "title": "LLMday NYC",
+    "time": "8 am–6 pm",
+    "category": "AI engineering",
+    "venue": "Microsoft Experience Center NYC",
+    "address": "677 Fifth Ave, New York, NY 10022",
+    "attendance": {
+      "registration": "open",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
+    "status": "Tickets open · early personal $74 or corporate $149 through Jan 18",
+    "description": "Meet developers working on agents, model evaluation and MCP during a single-track conference. The organizer has yet to publish the detailed schedule.",
+    "url": "https://luma.com/llmday-nyc-2027-q1",
+    "source": "https://llmday.com/2027-nyc-q1/",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-03-05",
+    "end": "2027-03-07",
+    "title": "Future of Nonfiction Video",
+    "time": "Fri 5:30–10 pm · Sat 9 am–6:30 pm · Sun 9 am–2 pm",
+    "category": "Film & media",
+    "venue": "NYC · register for venue details",
+    "address": "",
+    "attendance": {
+      "registration": "open",
+      "price": "paid",
+      "age": "unconfirmed"
+    },
+    "status": "Paid tickets · Friday-only option available",
+    "description": "Video Consortium’s Friday screening and panel lead into a host-announced afterparty. Saturday workshops and Sunday sessions give documentary filmmakers, editors and journalists more time to meet.",
+    "url": "https://luma.com/lyakh8ql",
+    "source": "https://videoconsortium.org/events/future-of-nonfiction-video-2027",
+    "checked": "2026-12-21"
+  },
+  {
+    "date": "2027-03-16",
+    "title": "TV Disrupt 2027",
+    "time": "Time to be confirmed",
+    "category": "Video engineering",
+    "venue": "Skylight at PENN 2",
+    "address": "Seventh Ave and W 32nd St, New York, NY",
+    "attendance": {
+      "registration": "unconfirmed",
+      "price": "unconfirmed",
+      "age": "unconfirmed"
+    },
+    "status": "Check with iSpot for 2027 registration and price",
+    "description": "Meet TV and streaming measurement teams to discuss AI and advertising. The organizer confirms the 2027 date and venue. Its page also displays older schedules, so a 2027 happy hour is unconfirmed.",
+    "url": "https://events.ispot.tv/tv-disrupt-2027",
+    "source": "https://www.ispot.tv/hub/events/",
+    "checked": "2026-12-21"
   }
 ]
